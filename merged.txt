@@ -1,17 +1,17 @@
 # AdGuard DNS 合并规则 — 自动生成，请勿手改
-# 生成时间: 2026-12-09 12:04:11 CST
+# 生成时间: 2026-12-10 16:09:40 CST
 # ----------------------------------------
 # 合并统计
 #   源数量:        8 成功 / 0 跳过
-#   原始规则总数:  1,305,099 行
+#   原始规则总数:  1,306,103 行
 #   去注释/空行:   -5,835 行
-#   整行去重删除:  -480,135 行
-#   最终保留:      819,129 行（压缩 37.2%）
+#   整行去重删除:  -480,714 行
+#   最终保留:      819,554 行（压缩 37.3%）
 # ----------------------------------------
 # 各源明细（原始行 → 有效行）
-#   filter.txt             204,009 → 202,333
+#   filter.txt             204,464 → 202,788
 #   hosts.txt              10,607 → 6,542
-#   adblocker              247,882 → 247,869
+#   adblocker              248,431 → 248,418
 #   mv.txt                 180 → 135
 #   easylist.txt           96,346 → 96,340
 #   adblockdns.txt         241,917 → 241,907
@@ -510756,6 +510756,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||08d59ed715.com^
 ||08e4efb6b8.com^
 ||08gamer.com^
+||08heb61d3.com^
 ||08pkgxft0u.com^
 ||08ro35delw.ru^
 ||08su45co5x.com^
@@ -511989,7 +511990,9 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||188bet.vote^
 ||188betcn2.com^
 ||188betguanfang.com^
+||188goal.com^
 ||188lux.com^
+||188pscn2.com^
 ||188sifu.com^
 ||188thethao.com^
 ||189-211-177-171.static.axtel.net^
@@ -512110,6 +512113,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||1b3472f772.com^
 ||1b3tmfcbq.de^
 ||1b51d89cf3.com^
+||1b5tep3woe22y454vj.rest^
 ||1b657cp.1b657c9d86843cc20c6e721e9173c8d4040a31c4.com^
 ||1b79f1c808.com^
 ||1b88cc6bce.7898a9d175.com^
@@ -512139,6 +512143,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||1bw7etm93lf.www.woodbrass.com^
 ||1bx3a4s2.xyz^
 ||1c.9tzeie61jyjnqtt.cyou^
+||1c0fbd6768.com^
 ||1c11f19f2a.com^
 ||1c46639b8d.aff15e203a.com^
 ||1c53c42275.com^
@@ -512987,6 +512992,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||2ce2.gulroi75yypi5vgvw9p3o.cyou^
 ||2celsius.net^
 ||2ch-d.fun^
+||2chwnproo94hqbwzyk.cfd^
 ||2cjlj3c15.de^
 ||2cn9g1efo.com^
 ||2cnjuh34jbman.com^
@@ -513628,6 +513634,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||3bet.you^
 ||3bfe089386.com^
 ||3bj8h6hcqtj1tpoc.m3e2wtrol97bcxygo.cyou^
+||3blu8ju2n653hz4uh3u.rest^
 ||3boyutludestek.org^
 ||3brothersinlaw.com^
 ||3bsoftware.com^
@@ -513963,6 +513970,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||41p.ggzpxymhpceopgtoc.cyou^
 ||41vtzzt0s.com^
 ||41y6xq3e4i.com^
+||41yrolo837ewwb72un48.cfd^
 ||42.by31x2o62bknl6996wv.cyou^
 ||42017531ea.811b27ab9f.com^
 ||4207008.com^
@@ -514001,6 +514009,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||42vaywaovr.com^
 ||42wr7.top^
 ||42ye.com^
+||42zfpbz4bj3n1to7264n.rest^
 ||430a045945.com^
 ||430e3e7989.com^
 ||431.red^
@@ -515053,6 +515062,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||609999.xyz^
 ||60ah.com^
 ||60cxjeiyq.com^
+||610ci4yu5.com^
 ||6111003890-prawnicy.storage.googleapis.com^
 ||6112358632-prawnicy.storage.googleapis.com^
 ||6112506624-prawnicy.storage.googleapis.com^
@@ -517080,6 +517090,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||9e6b5751c2.com^
 ||9e9cb445eb.com^
 ||9eb10b7a3d04a.com^
+||9eb7tp7gph77c9htz1hyz188c7im.cfd^
 ||9ekk.com^
 ||9ep0z3su1e.com^
 ||9ey943k86ocip5t7g7kn6872x4.rest^
@@ -520249,6 +520260,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||abkzitollpce.com^
 ||ablage.heytoki.de^
 ||ablatetjaele.com^
+||ablautpricks.cyou^
 ||ablautsstannic.cyou^
 ||ablazebust.com^
 ||ablazesubconsciousadulate.com^
@@ -521007,7 +521019,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||acemlnb.com^
 ||acenar.com^
 ||acento.com^
-||aceovercomers.screenconnect.com^
 ||aceporntube.com^
 ||acera.co.uk^
 ||acerbityaisle.com^
@@ -526760,7 +526771,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||adscendmedia.com^
 ||adscfg.togothermany.cn^
 ||adscfg.uqualities.com^
-||adscheckvetoke.com^
 ||adschill.com^
 ||adscholar.com^
 ||adscholars.com^
@@ -527151,7 +527161,9 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||adserver.zander.online^
 ||adserver.zeichensetzen.de^
 ||adserver01.de^
+||adserver1-images.backbeatmedia.com^
 ||adserver1.
+||adserver1.backbeatmedia.com^
 ||adserver1.hookyouup.com^
 ||adserver1.sonymusiceurope.com^
 ||adserver1.wmads.com^
@@ -530010,6 +530022,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ahousewaits.com^
 ||ahov1.top^
 ||ahoy-internal-ads-hv.b-cdn.net^
+||ahpmsygvnzssy.site^
 ||ahqognnmymar.com^
 ||ahqoqgffak.in^
 ||ahrefs.com^
@@ -530178,7 +530191,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||aileenstudents.com^
 ||aileenunlittuilyie.cyou^
 ||ailgfmm.shop^
-||aili.com^
 ||ailla.abphotos.link^
 ||ailmalcf.curology.com^
 ||ailmalcf.withagency.com^
@@ -531929,6 +531941,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||alty.fun^
 ||alulasimia.com^
 ||alulmjfdcqkfm.space^
+||alumelaxeman.com^
 ||aluminspimpery.com^
 ||aluminum.news^
 ||aluminumoutageprovince.com^
@@ -532324,6 +532337,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ammonia20.com^
 ||ammoniacognatesupportive.com^
 ||ammonicdowsing.com^
+||ammrtmvuuasbg.site^
 ||ammunitionlikelihoodtrigger.com^
 ||amnestygall.com^
 ||amnet.tw^
@@ -532517,6 +532531,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||amureo.shop^
 ||amused-condition.com^
 ||amusedanswer.com^
+||amusedaspen.mobi^
 ||amusedaster.me^
 ||amusedbucket.com^
 ||amuseddish.com^
@@ -539244,6 +539259,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||anceovarec.cfd^
 ||ancestorheadquarters.com^
 ||ancestortabloid.com^
+||ancewtvpcexep.space^
 ||anchbatic.co.in^
 ||anchorbiology.com^
 ||anchorclimate.com^
@@ -539391,6 +539407,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||angelinna.free.fr^
 ||angelltennis.co.uk^
 ||angereasy.com^
+||angevinberidesinners.cyou^
 ||anginasstucken.cfd^
 ||angiomonas.store^
 ||anglehateboots.com^
@@ -539718,6 +539735,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||antelope.journeyofanurse.com^
 ||antelope.targetinternet.com^
 ||antelope.u3a.com.au^
+||antelopespice.com^
 ||antelopevalleytoday.com^
 ||antennamarsh.com^
 ||antennash.com^
@@ -539992,6 +540010,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||aowaat.elfadistrelec.fi^
 ||aowiifgsuhvxf.site^
 ||aowzvryshebdt.online^
+||aowzxgzhijhoo.website^
 ||aoxx69.net^
 ||aoyptpffgxcjy.website^
 ||aoyzivvtxwzev.online^
@@ -544193,6 +544212,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||aritzal.com^
 ||ariyayin.com^
 ||arizona-golf-vacations.com^
+||arizonataled.rest^
 ||arjel-casino.fr^
 ||arjuncricket.site^
 ||ark.cp21.ott.cibntv.net^
@@ -544710,6 +544730,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ashrafidoria.com^
 ||ashrafiundined.com^
 ||ashrivetgulped.com^
+||ashsreaqj.in^
 ||ashthtddicgnf.site^
 ||ashtraysuburb.com^
 ||ashtraythreederange.com^
@@ -545454,6 +545475,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||athansie.com^
 ||athbagyidpvog.site^
 ||atheismcard.com^
+||atheizeparts.com^
 ||athelittlewallo.com^
 ||athelmaney.com^
 ||athena-ads.wikia.com^
@@ -545694,6 +545716,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||attentionantecedentsuperb.com^
 ||attentionhumour.com^
 ||attentivecategory.com^
+||attentivedetail.com^
 ||attentiveshock.com^
 ||attentivetorches.com^
 ||attester-recharges.fr^
@@ -546632,7 +546655,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||aws-br-pic.kwai.net.iberostar.com^
 ||aws-ire-alb-net-pro-matomo-80-257676970.eu-west-1.elb.amazonaws.com^
 ||aws-serverless-tools-telemetry.us-west-2.amazonaws.com^
-||aws-v2-cdn.token.im^
 ||aws.userlogsanalytics.com^
 ||awsexam.quantresear.ch^
 ||awsgttmm.blackandblanc-fleur.com^
@@ -547028,6 +547050,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||azbns.com^
 ||azbrtw.anydesk.com^
 ||azbusinessdaily.com^
+||azbxzmdrecpti.space^
 ||azcatholictribune.com^
 ||azcfnbfhxfytj.online^
 ||azclip.co.ua^
@@ -547871,6 +547894,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||balanceathlete.com^
 ||balancedpasta.info^
 ||balancedsuppercreed.com^
+||balancedtrail.pro^
 ||balancegardenpath.xyz^
 ||balanceguide.net^
 ||balancenotes.com^
@@ -548056,6 +548080,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||banditsschmitz.cyou^
 ||bandletscobs.qpon^
 ||bandoraclink.com^
+||bandpecmolf.in^
 ||bandswell.com^
 ||banefulpunkas.com^
 ||banei-keiba.or.jp^
@@ -548515,6 +548540,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||barren-theory.com^
 ||barrensaskos.com^
 ||barrerameconweb.cfd^
+||barrerrooked.rest^
 ||barresrelists.com^
 ||barrister.org.cn^
 ||barrister85.top^
@@ -548607,6 +548633,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||bassbetcasinos.fr^
 ||bassbetofficiel.fr^
 ||bassemeraldlizzie.com^
+||bassusillamon.com^
 ||bastardnonethelessuseless.com^
 ||bastianrugging.cfd^
 ||bastingart.com^
@@ -548672,6 +548699,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||battueskink.com^
 ||battutagalluot.qpon^
 ||battutocritics.com^
+||batuleleapful.cfd^
 ||bauakusagebyu.space^
 ||bauddoih.com^
 ||bauernative.com^
@@ -549253,6 +549281,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||bdpgjmobltabc.space^
 ||bdphtzfhmnfxo.space^
 ||bdplus.baidu.com^
+||bdprbzxmmigaj.online^
 ||bdqgzgxscehzk.online^
 ||bdqvqx.aronimoto.it^
 ||bdqzcj.micuento.com^
@@ -549527,7 +549556,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||beafdf.restaupro.com^
 ||beagle.prod.tda.link^
 ||beaglemanipulate.com^
-||beak.in^
 ||beakedlacmoid.cfd^
 ||beakfuljato.com^
 ||beakoncapitholm.com^
@@ -549914,6 +549942,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||belongingstransform.com^
 ||belordrabato.cyou^
 ||beloved.noemi-mia.com^
+||belovedgemel.cfd^
 ||belovedset.com^
 ||below.adsdomaintracking.com^
 ||belowdeck.finnlines.com^
@@ -550322,6 +550351,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||bestwestern.data.adobedc.net^
 ||bestwm.info^
 ||bestx.stream^
+||bestzebra.mobi^
 ||besucher.nona.de^
 ||besucherstatistiken.com^
 ||besucherzaehler-counter.de^
@@ -550796,6 +550826,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||bfast.com^
 ||bfatejqxzleqa.site^
 ||bfaubcoezrihe.site^
+||bfazufjxdghdt.website^
 ||bfbfkhz.cc^
 ||bfblyaqvcnaat.space^
 ||bfbna.charleskeith.com^
@@ -550850,6 +550881,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||bfrcs.avidgear.com^
 ||bfrdj.thewoodveneerhub.co.uk^
 ||bfrjiwydcakxu.site^
+||bfrkkmogbrfua.site^
 ||bfrrndnsbmiov.site^
 ||bfshan.cn^
 ||bfsqzaxsjeycw.space^
@@ -550880,6 +550912,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||bg4nxu2u5t.com^
 ||bgakgj.smartbuyglasses.nl^
 ||bgalytics.com^
+||bgapfpzdrmyhm.space^
 ||bgaycm.exvital-shop.de^
 ||bgbaner.com^
 ||bgbaysohkaaee.site^
@@ -551634,6 +551667,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||bihogbawtvemq.site^
 ||bihsmqzbujo.tyle.workers.dev^
 ||bihunekus.com^
+||bijaomnium.com^
 ||bijawhortle.top^
 ||bijisdikvmufo.online^
 ||bijkep.hotelesestelar.com^
@@ -551789,6 +551823,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||binioudaikers.cyou^
 ||binioujipper.com^
 ||binioumusales.rest^
+||biniouspaeingcraie.cyou^
 ||binitsmasticcalloo.cfd^
 ||binlayer.com^
 ||binlayer.de^
@@ -552077,6 +552112,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||bitstarz28.com^
 ||bitstreamai-tech.com^
 ||bitsumactivationserver.com^
+||bitter-committee.pro^
 ||bitter-sick.pro^
 ||bitter.amsterdamguide.dk^
 ||bitterstrawberry.com^
@@ -552253,6 +552289,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||bjswholesaleclubinc.data.adobedc.net^
 ||bjtag.littlespoon.com^
 ||bjtbftnsaffhh.online^
+||bjtejpzuglcef.online^
 ||bjteqhtjpoxpi.site^
 ||bjtetgljthqlf.space^
 ||bjtkd.venum.com^
@@ -553133,6 +553170,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||bmdeit4.site^
 ||bmdffai.zerowastestore.com^
 ||bmdhtzhouesyq.online^
+||bmdjhhvpdyydf.online^
 ||bmdlexeunvdbt.site^
 ||bmefkyuauinps.space^
 ||bmetrack.com^
@@ -553527,6 +553565,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||bocaconsumo.cyou^
 ||bocaiwang.tmdss.com^
 ||bocardocalfs.rest^
+||bocardosunlet.cyou^
 ||bocasinsignaprelect.qpon^
 ||bocciesbinderstraced.cfd^
 ||bocciuncost.cyou^
@@ -553685,6 +553724,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||bollingpatties.com^
 ||bollixesyoungblkkoods.info^
 ||bollixpapula.com^
+||bollsflorae.com^
 ||bollyocean.com^
 ||bollywoodmenswear.com^
 ||boloderolo.sintta.com.br^
@@ -554491,6 +554531,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||bracessummery.cyou^
 ||brachiatexxs.info^
 ||brachiopodousroisterbrother.com^
+||bracingrehemnewborn.cyou^
 ||bracketauthorizedportray.com^
 ||braconamphion.click^
 ||bractivacar.eccocar.com^
@@ -554734,6 +554775,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||braveflash.digital^
 ||bravefork.com^
 ||braveglobal.tv^
+||bravejersey.mobi^
 ||bravekgaldor.com^
 ||bravelyallocationbeseech.com^
 ||bravemarket.digital^
@@ -554862,6 +554904,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||breezefieldstudio.xyz^
 ||breezybamboo.com^
 ||breezybright.com^
+||breezyfoam.pro^
 ||breezygrove.com^
 ||breezyiron.biz^
 ||breezyiron.mobi^
@@ -555341,6 +555384,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||brrymylzryxdd.site^
 ||brs.hitotsuma.net^
 ||brshareandrent.eccocar.com^
+||brsjkcfysdulk.website^
 ||brsmovecity.eccocar.com^
 ||brsolenelocation.eccocar.com^
 ||brsrvr.com^
@@ -555696,6 +555740,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||btnativedirect.com^
 ||btncdn.com^
 ||btnmlbep.casamingo.gift^
+||btnpwfgckcgxv.site^
 ||btnqi.zcaddystore.com^
 ||btnspihedggvk.website^
 ||btoazujuhpoca.space^
@@ -556040,6 +556085,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||bullionglidingscuttle.com^
 ||bullionyield.com^
 ||bullpupknurls.shop^
+||bullseye.backbeatmedia.com^
 ||bullwhip.cloud^
 ||bulmaki.shop^
 ||bulochka.xyz^
@@ -556505,6 +556551,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||bvnfvpxegkfhj.site^
 ||bvnnxhmypzrpbe.com^
 ||bvnswoiconvxd.site^
+||bvot9hruq9h2i39gi35h35hk.cfd^
 ||bvpicpsbasens.site^
 ||bvpqrydt.xyz^
 ||bvqfh.skinesa.com^
@@ -556895,6 +556942,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||bzgitoyikbwll.space^
 ||bzgmcqqfxd.com^
 ||bzimzdeexerat.space^
+||bzkqqzlolmabt.space^
 ||bzl4ymobfn8j69kog835xvoq7q81olmhl8j.cyou^
 ||bzlhbajvnuatq.site^
 ||bzlhpo.komamono-honpo.com^
@@ -557336,7 +557384,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||c35qvq2667pcek.whpi8vmvhpnptxx.cyou^
 ||c360sms.hrblock.com^
 ||c3c320dc07.3aab2fb96a.com^
-||c3c3859975.1c0fbd6768.com^
 ||c3metrics.com^
 ||c3metrics.medifast1.com^
 ||c3mldou51.com^
@@ -557550,6 +557597,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||cachegorilla.com^
 ||cachenotice.cp11.ott.cibntv.net^
 ||cachesrv-whatsapp.com^
+||cachetsagain.click^
 ||cachewabbler.com^
 ||cachinafalters.cyou^
 ||cachoustalls.cyou^
@@ -558119,6 +558167,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||canid.20inchlabs.com^
 ||canidae.collectingsocialphoto.org^
 ||canidae.fidum.uk^
+||caninesaugural.com^
 ||canineschiller.cfd^
 ||caninesindium.com^
 ||canisdispa.store^
@@ -559042,6 +559091,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||cardionv.com^
 ||cardivil-new.com^
 ||cardmethod.com^
+||cardolanode.rest^
 ||cardoonduntsvaward.cyou^
 ||cardproducer.com^
 ||cards-clnxml-services.net.mydays.de^
@@ -559084,6 +559134,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||carefulcoffee.info^
 ||carefulcoffee.org^
 ||carefuldolls.com^
+||carefulpearl.com^
 ||carefultiger.com^
 ||carefulwater.com^
 ||careless05.com^
@@ -559101,6 +559152,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||cargrasp.com^
 ||cargueddasewechummer.cyou^
 ||carhsdpr.barbeariadodom.com.br^
+||cariamablens.com^
 ||cariangrists.cfd^
 ||caribalpicea.com^
 ||caribanpitmans.com^
@@ -559250,6 +559302,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||carvolheed.cfd^
 ||carvonecerebra.cfd^
 ||carvyre.com^
+||carwheelcn.com^
 ||cas.ai^
 ||cas.akneambulanz.at^
 ||cas.bello-mieze.de^
@@ -559674,6 +559727,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||cat.xiaojiji.nl^
 ||cat.xiaoshabi.nl^
 ||catad5959.com^
+||catalanpealed.rest^
 ||catalia.de^
 ||catalog.fjwhcbsh.com^
 ||catalog.printplace.com^
@@ -560111,6 +560165,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ccgsst.caasco.com^
 ||ccgtm.curiouscardinals.com^
 ||ccgtm.healthycell.com^
+||ccgxcffdfbpql.website^
 ||cchlhb.budgetsport.fi^
 ||cchnpbuhhbiux.space^
 ||cchome-stage.adobe.io^
@@ -560160,6 +560215,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ccntbsdmrktng.com^
 ||ccnv.konekti.com.br^
 ||ccnvdnqahkmno.space^
+||ccnzqkuhybvua.site^
 ||ccopyright.org^
 ||ccp-pakistan.org.pk^
 ||ccpa-script.psg.nexstardigital.net^
@@ -562145,6 +562201,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||chatgptsidebar.pro^
 ||chathub-whatsapp.com^
 ||chatinator.com^
+||chatinohawse.com^
 ||chatintr.com^
 ||chatlgpt.com^
 ||chatlink-whatsapp.com^
@@ -562265,6 +562322,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||cheerercrackup.cfd^
 ||cheerfulanimal.com^
 ||cheerfulbubble.org^
+||cheerfulcanoe.com^
 ||cheerfulcheckbookmason.com^
 ||cheerfulridge.com^
 ||cheeroredraw.com^
@@ -562655,6 +562713,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||chris.greengarage.dk^
 ||chris.lessworries.com^
 ||chriscerda.com^
+||chrismtilbury.com^
 ||chrisomrrsconglomerateur.info^
 ||christedcodes.org^
 ||christian.lifeway.com^
@@ -562720,6 +562779,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||churchinmanila.org^
 ||churchkhela.site^
 ||churchyardlikinglockdown.com^
+||churllouies.click^
 ||churralkines.shop^
 ||churro.noteapps.info^
 ||churromisos.com^
@@ -562796,6 +562856,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||cialis-store.shengen.ru^
 ||cialisfr.fr^
 ||ciaoslimburn.pl^
+||ciaurrmnunfps.online^
 ||cibago.com^
 ||cibersexo.eu^
 ||cibersexo.net^
@@ -563427,7 +563488,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||clashdaily.com^
 ||clashprobation.com^
 ||claspedstabber.com^
-||class1004.dothome.co.kr^
 ||classerdotlike.cfd^
 ||classic-bonus.com^
 ||classic-tote.shop^
@@ -563477,6 +563537,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||clbjmp.com^
 ||clc.stackoverflow.com^
 ||clc.wanmancn.com^
+||clcgdkhhajjpk.site^
 ||clck.adskeeper.com^
 ||clck.dzen.ru^
 ||clck.edadeal.ru^
@@ -564805,7 +564866,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||clouddocportal.com^
 ||clouderrorreporting.googleapis.com^
 ||cloudfam-analytics.anshubhardwaj966.workers.dev^
-||cloudfare.agency^
 ||cloudfilt.com^
 ||cloudflane.com^
 ||cloudflare.vc^
@@ -564874,6 +564934,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||cloudx.io^
 ||cloudy-inevitable.pro^
 ||cloudyagate.com^
+||cloudybakery.com^
 ||cloudybamboo.com^
 ||cloudybarn.com^
 ||cloudylemon.pro^
@@ -564949,6 +565010,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||cluep.com^
 ||clugblieteuus.site^
 ||clumperrucksey.life^
+||clumsy.xhamster.com^
 ||clumsybuttonbristle.com^
 ||clumsycar.com^
 ||clunder.net^
@@ -565587,6 +565649,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||cobwebsituationstyling.com^
 ||coc-gov.com^
 ||cocambgwyeeym.website^
+||cocaoporos.cyou^
 ||coccidmiaows.com^
 ||cochin.net.anwalt.de^
 ||cochinvoided.cyou^
@@ -565768,6 +565831,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||cogocast.net^
 ||cogocs.com^
 ||coguan.com^
+||cogwaysdoggone.cyou^
 ||cogwayskerb.com^
 ||cogxmr.travelplanet.pl^
 ||cogxnkfudgi.com^
@@ -567046,6 +567110,8 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||colorandcotton.com^
 ||colorandnoise.com^
 ||colorfilter.net^
+||colorfulalmond.com^
+||colorfulbonsai.com^
 ||colorfulculture.click^
 ||colorfuleconomy.pro^
 ||colorfulneon.com^
@@ -569438,6 +569504,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||cotovip.com^
 ||cotrck.com^
 ||cottagewidowy.qpon^
+||cottedepiglot.com^
 ||cottoncloud.net^
 ||cotttortor.cyou^
 ||cotxriwmudsth.website^
@@ -569449,6 +569516,8 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||coucheehyalins.shop^
 ||cougar.augmentedmindapp.com^
 ||cougar.wzulfikar.com^
+||cougarblossom.com^
+||cougarwind.info^
 ||couhlzwtsxkix.site^
 ||couldprecyst.com^
 ||couleurhoaryzymomin.cfd^
@@ -570828,6 +570897,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||crispdune.com^
 ||crispmedia.com^
 ||crispterracedamage.com^
+||crispwaltz.com^
 ||crispwireless.com^
 ||cristalplacoire.com^
 ||cristinaferrarecooks.com^
@@ -571383,6 +571453,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||cskhxacminhtaikhoangarena-vn.com^
 ||cskscenery.com^
 ||cslcbabvxbbnr.site^
+||cslidleiosomh.site^
 ||cslmpnddwujdf.space^
 ||csm.magnetintell.com^
 ||csma95349.analytics.edgesuite.net^
@@ -571396,6 +571467,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||csom844jkc.com^
 ||csos-prevalidated-telemetry-eu-central-1.s3.eu-central-1.amazonaws.com^
 ||csos-prevalidated-telemetry-eu-west-1.s3.eu-west-1.amazonaws.com^
+||csotbarel.com^
 ||csp-collector.appspot.com^
 ||csp-report.marketing.aws.dev^
 ||csp-reporting.cloudflare.com^
@@ -571643,6 +571715,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ctgxakoxvb.com^
 ||cthbrm.bridgeimoveis.com.br^
 ||ctheibgpttmxu.site^
+||ctiadkqkoo.in^
 ||ctibank.com^
 ||ctiegx.kagu-wakuwaku.com^
 ||ctifociotnerp.site^
@@ -571991,6 +572064,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||cueohf.superforum.fr^
 ||cueohf.swedishforum.net^
 ||cueohf.umforum.net^
+||cuescucnipxdt.online^
 ||cueweliqubbvh.space^
 ||cufcw.com^
 ||cufmmuhibj.in^
@@ -572166,6 +572240,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||curiositycognition.com^
 ||curious.cognyte.com^
 ||curiousbirch.mobi^
+||curiouscanvas.info^
 ||curiouschalk.com^
 ||curiousjeans.com^
 ||curiouslyplanning.com^
@@ -572219,6 +572294,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||curthkivew.com^
 ||curtlaxbillowy.cyou^
 ||curtsylooie.qpon^
+||curubachymetogate.cyou^
 ||curuleshanks.cyou^
 ||curvazi.shop^
 ||curvedheldideal.com^
@@ -575611,6 +575687,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||dafawin.com^
 ||daffaite.com^
 ||daffodilacorn.com^
+||daffodilalder.com^
 ||daffodilfrost.mobi^
 ||daffodilrock.mobi^
 ||daffyhazan.com^
@@ -582268,7 +582345,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||datatechdrift.com^
 ||datatechone.com^
 ||datatechonert.com^
-||datatimes.centralus.cloudapp.azure.com^
 ||datatrack.congressocied.com.br^
 ||datatrack.myrnk.com^
 ||datatrack.rnkhealthmeds.com^
@@ -582431,6 +582507,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||dawin.tv^
 ||dawmac.com.au^
 ||dawn3host.com^
+||dawnaspen.biz^
 ||dawncapitium.com^
 ||dawncrestharbor.top^
 ||dawnfilthscribble.com^
@@ -582467,6 +582544,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||daylightparcel.shop^
 ||daylongrankish.cyou^
 ||daynkw.architecturaldepot.com^
+||daysiqmjchikj.online^
 ||daytoday.ownbazarbd.com^
 ||daytonaspin-casino.fr^
 ||daytonaspincasino.fr^
@@ -582805,6 +582883,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||dcjpnlusvdctk.space^
 ||dcjvnjnkhanpk.space^
 ||dcjxowgfytohp.space^
+||dckfckkunzgem.space^
 ||dckiwt.eataly.com^
 ||dckptvizkplre.space^
 ||dckquo.holzprofi24.de^
@@ -582823,6 +582902,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||dcniko1cv0rz.cloudfront.net^
 ||dcnkrd.baseballsavings.com^
 ||dcnokhoxriblg.online^
+||dcnvxtguidlpz.online^
 ||dco.coupang.com^
 ||dcoardvma.in^
 ||dcoe-ordering.net.mydays.de^
@@ -583731,6 +583811,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||deltaoutline8.com^
 ||deltarockme.com^
 ||deltascobwork.cfd^
+||deltoidbuffer.cfd^
 ||deltraff.com^
 ||delucezigzag.cyou^
 ||deludecoquita.rest^
@@ -583927,6 +584008,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||depmestiza.com^
 ||depopulation.news^
 ||deportesadelaida.com^
+||deportevees.com^
 ||deposallowsingobloquy.cyou^
 ||depot.cranepi.com^
 ||depotdownloader.com^
@@ -584825,6 +584907,8 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||dhplma.pontofrio.com.br^
 ||dhpmovkvy.com^
 ||dhqhmbwnimaph.space^
+||dhqjbdieelwmk.space^
+||dhqnjmgvgmnmf.space^
 ||dhqp68.com^
 ||dhqpj.everydayreliefhub.com^
 ||dhqpzpikvmfaq.site^
@@ -586699,6 +586783,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||dmxhgf4zuwdvu.cloudfront.net^
 ||dmxleo.com^
 ||dmxleo.dailymotion.com^
+||dmxnlghzkltjk.site^
 ||dmxprovip.com^
 ||dmxqacvbskeqg.site^
 ||dmxtdltgndcco.site^
@@ -587291,7 +587376,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||donttbeevils.de^
 ||donuheridimylo.com^
 ||donut.thebakeacademy.com^
-||donutsmpclient.net^
 ||donwgdsqq.com^
 ||doo6pwib3qngu.cloudfront.net^
 ||doo888x.com^
@@ -587903,6 +587987,8 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||dragoncapitalmoney.com^
 ||dragoncapitalvay.com^
 ||dragonfly.jala-one.com^
+||dragonflybirch.pro^
+||dragonflypond.biz^
 ||dragonflyproblemsubway.com^
 ||dragonia-casino-101.fr^
 ||dragonia-casino.fr^
@@ -588031,6 +588117,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||dremymtjoihec.online^
 ||drenchedtidyarticle.com^
 ||drenchvaire.cfd^
+||drengslips.cfd^
 ||drenix50kp.com^
 ||drenqavo.shop^
 ||drentheobserver.info^
@@ -588099,6 +588186,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||drive.seagate.com^
 ||drive.waitrapp.com^
 ||drivecasinofrance.fr^
+||driveldeino.com^
 ||drivenetwork.online^
 ||drivenetwork.ru^
 ||driveniq.com^
@@ -588185,6 +588273,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||drpengermany.com^
 ||drpep.crossoversymmetry.com^
 ||drqkgbytuwdpi.site^
+||drrtrwiaeijti.site^
 ||drrykr.com^
 ||drs.net.mydays.de^
 ||drsbf.hannaandersson.com^
@@ -589302,6 +589391,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||duepose.com^
 ||duetcode.com^
 ||duetocovid19.com^
+||duetsyapping.cyou^
 ||duettolutistssquama.qpon^
 ||dueu.0fwg.cn^
 ||dufai4b1ap33z.cloudfront.net^
@@ -589565,6 +589655,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||dvlmn.swolverine.com^
 ||dvloxiskkpxmh.online^
 ||dvmdwmnyj3u4h.cloudfront.net^
+||dvmgjjzohpkil.site^
 ||dvmhm.gratsi.com^
 ||dvmira.keskisenkello.fi^
 ||dvmqofyiyqkqe.site^
@@ -591231,6 +591322,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ealvusnyonhwy.online^
 ||eamdorayfscon.website^
 ||eamgn.littleme.com^
+||eamnfbulxcxwi.site^
 ||eamob.com^
 ||eamsst.eamtijewelry.com^
 ||eanalytics.linqi.de^
@@ -591850,6 +591942,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||echedarnatto.cfd^
 ||echidna.honeybadger.io^
 ||echinalfp.cyou^
+||echinidcoelect.com^
 ||echistampoon.cyou^
 ||echiurojjidgunnel.info^
 ||echku.glassworkslondon.com^
@@ -593153,6 +593246,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||eifjk.bookpinch.com^
 ||eifkea.lfmaquinaseferramentas.com.br^
 ||eiftfa.fashionette.de^
+||eifunkzdkfpjx.website^
 ||eigbxvnpedwcv.site^
 ||eigenwahrenz.net^
 ||eiget.xyz^
@@ -593326,6 +593420,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ekazkyos.maanta.pl^
 ||ekazkyos.maantaoutdoor.com^
 ||ekbndmhjnoxin.space^
+||ekbpgngzkbvzr.online^
 ||ekcdojssgniji.site^
 ||ekclickei.ekclickei.com^
 ||ekcwpdoanxcsl.online^
@@ -593518,6 +593613,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||electzivo.com^
 ||electzoro.com^
 ||elegantandorganized.com^
+||elegantbass.biz^
 ||elegantboulevard.com^
 ||elegantcone.com^
 ||elegantimpose.com^
@@ -594036,6 +594132,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||eluantbested.com^
 ||eludestop.cyou^
 ||eludingkabikis.rest^
+||elufkewrfzcmk.space^
 ||elunai.shop^
 ||elupe.spartan.com^
 ||eluqvijxickdj.space^
@@ -594060,6 +594157,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||elwebmx21.com^
 ||elwfmbqrgrlse.website^
 ||elwqelwqele.duckdns.org^
+||elwvapqlscamw.website^
 ||elxfxkrslholc.online^
 ||elxyjydgedvka.site^
 ||elydkznpltm.com^
@@ -594872,6 +594970,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||encystseverwho.rest^
 ||enczylzgxxewc.space^
 ||endangerunderneathcar.com^
+||endazehotta.com^
 ||endedstrung.com^
 ||endeignbullom.qpon^
 ||endemazame.cyou^
@@ -595242,6 +595341,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||enlargementemergencyflank.com^
 ||enlightencareerschronicle.com^
 ||enlightenedmountain.com^
+||enlistfogyishfz.cyou^
 ||enlivenindex.com^
 ||enlor.xyz^
 ||enlvs.com^
@@ -595614,6 +595714,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||epem1wcu172pkob67xuifg9.cyou^
 ||eperfectdata.com^
 ||epernn.cn^
+||epeustowheesdisple.cfd^
 ||epezqy.plaisio.gr^
 ||epfbzwz7ni.com^
 ||epfpjvxydyxux.website^
@@ -595927,6 +596028,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||erefirocogjnh.space^
 ||ereg.adobe.com^
 ||erehenqvwqdw.com^
+||erekykotdloir.space^
 ||erelongjinxes.cfd^
 ||eremogaudio.it^
 ||ereportz.com^
@@ -595967,6 +596069,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||eriecotimes.com^
 ||erieparoofers.net^
 ||erikitelustre.com^
+||eringogleba.rest^
 ||erinhphotography.com^
 ||erionoxcintene.com^
 ||erisilplus.pl^
@@ -595991,6 +596094,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ermowffamrahw.website^
 ||ern-register.de^
 ||ern-system.de^
+||ern7853ruxeghm.cfd^
 ||erne.co^
 ||ernga.alexnalexrealty.com^
 ||erniphiq.com^
@@ -596933,6 +597037,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||euggmi.nicosuma.com^
 ||eugkpjjonhuts.space^
 ||eugtm.casio.com^
+||eugwdbfdmqvjo.website^
 ||euhlsaozspotf.online^
 ||euhqwrkcmqhdl.online^
 ||euhrzv.rugstudio.com^
@@ -598815,6 +598920,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||eyjs.b7nkd.cn^
 ||eyjwalpeqgabo.site^
 ||eykfujuiyxptn.online^
+||eyleaxmghlrrb.space^
 ||eylnhf.jobhouse.jp^
 ||eylqdmtg.tallerdelcuadro.online^
 ||eylzypoaxzyjs.online^
@@ -598844,6 +598950,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||eytrijnihxqnx.online^
 ||eytsoft.com^
 ||eyuufdyvvbosk.website^
+||eyvhkgxjppfai.online^
 ||eyvkuk3n6j737.ugnhc51np9pyhxzh3xjrf38.cyou^
 ||eyvpwdldzzrbk.space^
 ||eyvsrixrzszkl.online^
@@ -599260,6 +599367,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||fable-shine.com^
 ||fabledglory.com^
 ||fabledsoul.com^
+||fableport.quest^
 ||fabric-analytics.com^
 ||fabric.io^
 ||fabricsdirect4you.com^
@@ -599441,6 +599549,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||fair-2sale.com^
 ||fair-scout.com^
 ||fair.sogou.com^
+||fairacorn.pro^
 ||fairalley.biz^
 ||fairanalytics.de^
 ||fairdatacenter.de^
@@ -600423,6 +600532,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||fcnbkyzloyfgx.site^
 ||fcnhjomrydsct.website^
 ||fcnqkw.xeroshoes.com^
+||fcnyexlycrtzz.website^
 ||fco896oi39.com^
 ||fcomppastis.com^
 ||fcone.demo-charitablegift.com^
@@ -600491,7 +600601,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||fdbfd.whiskyclubuk.com^
 ||fdbhv.knix.com^
 ||fdbxvbmowcgxu.space^
-||fdc.my0511.com^
 ||fdcea.com^
 ||fdcfbvikm.com^
 ||fdcgobvx.searchmind.dk^
@@ -600515,6 +600624,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||fdixsh.platypusshoes.com.au^
 ||fdj.fr^
 ||fdjgkdfjklg.shop^
+||fdjtuxedlstig.com^
 ||fdk6z2l7jt.com^
 ||fdkbu.thespeakerlab.com^
 ||fdkczgxuiugvb.website^
@@ -600547,12 +600657,12 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||fdsd22.com^
 ||fdseb8s0y.com^
 ||fdsq.vb4rvq.cn^
-||fdstat.vip^
 ||fdsur.com^
 ||fdsz.n27lw.cn^
 ||fdt.kraken.com^
 ||fdtarpaueilvrs.com^
 ||fdueqkflucika.online^
+||fdusyjfvfodrs.online^
 ||fdv77tcm.bsteuern.com^
 ||fdvdsaixfridm.online^
 ||fdvnjghyybnsu.website^
@@ -600597,6 +600707,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||feast-events.guardianapis.com^
 ||featherstage.com^
 ||feathr.co^
+||featishmalouah.com^
 ||feature-fix.net.mydays.de^
 ||feature-flag-edge.live.clickbus.net^
 ||feature.fm^
@@ -600609,6 +600720,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||featuregates.org^
 ||featurelockout.com^
 ||featurerunalltestsalways.net.mydays.de^
+||feauzomkvdqtq.online^
 ||feavq.freeeasemd.com^
 ||feb.hdingkun.com^
 ||febcyv.joshi-spa.jp^
@@ -601113,6 +601225,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ffolb.truegloryhair.com^
 ||ffpmlheychmat.store^
 ||ffponnvhnttoh.online^
+||ffqgtidplpywd.website^
 ||ffqumyjlunpga.online^
 ||ffre.ffrepair.com^
 ||ffrmel.gerryweber.com^
@@ -601540,7 +601653,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||files.csr11.net.anwalt.de^
 ||files.dsnetwb.com^
 ||files.info.posteitaliane.it^
-||files.kaiten.ru^
 ||files.pbgiris.com^
 ||files.trade4rex.com^
 ||files.udawy.com^
@@ -602482,6 +602594,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||fishing.bucketbro.com.au^
 ||fishing.daigostudio.com^
 ||fishinghandcuff.com^
+||fishingheart.com^
 ||fishingkitshop.com^
 ||fishingrodsgalore.com^
 ||fishingtoolsbox.com^
@@ -603210,6 +603323,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||fls-na.amazon.com^
 ||flsdxnihnyv.com^
 ||flsfzr.cn^
+||flsjfbczfd.com^
 ||flsjgpqtrtzhn.site^
 ||flspf.mysupplementstore.com^
 ||flsrv.net^
@@ -603542,6 +603656,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||foallmilyplagiarists.info^
 ||foaltax.com^
 ||foamierazotin.cfd^
+||foamilyreif.com^
 ||foamr.nl^
 ||foartesimplu.com^
 ||foatk.eczemahoneyco.com^
@@ -603677,6 +603792,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||fond-might.com^
 ||fond-obligation.pro^
 ||fondingczzhiller.info^
+||fondlehiring.com^
 ||fondonberake.com^
 ||fondstudy.com^
 ||fonduepinned.cfd^
@@ -604472,6 +604588,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||fpcdallasstars.nhl.com^
 ||fpcdn.io^
 ||fpcjdmgsvsqud.website^
+||fpcjqqngjusnf.website^
 ||fpclub.ru^
 ||fpcn.bpsgameserver.com^
 ||fpconfig.net^
@@ -605402,6 +605519,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||fryhzcadnypnn.online^
 ||fryingschanz.com^
 ||frykyuoqcto.com^
+||frynpebu.in^
 ||frzbly.cosdlazdrowia.pl^
 ||frzgerjccnf.com^
 ||frzlftr9y.com^
@@ -605559,6 +605677,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ftkzyiodhghcs.site^
 ||ftlaunchpad.ai^
 ||ftm.fluencyinc.co^
+||ftmcomfqtkzlo.site^
 ||ftmcu.charleskeith.com^
 ||ftmou.xvilatorre.com^
 ||ftmowtwqigrqn.site^
@@ -605729,6 +605848,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||fukushimawatch.com^
 ||fukutema.com^
 ||fukzsbkp8.com^
+||fulabohawnteest.cyou^
 ||fulcio.fr^
 ||fulcranefx.com^
 ||fulcvivy.bernies.store^
@@ -606742,6 +606862,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||g3.letv.com^
 ||g33ktr4ck.com^
 ||g33tr4c3r.com^
+||g37c2m9erpb8lxwm.cfd^
 ||g3m92egwo.com^
 ||g3r42nupq17ii6xt.rest^
 ||g4.iqilu.com^
@@ -606967,6 +607088,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||gadtrk.lindomeflytt.se^
 ||gadzooksrudely.com^
 ||gae.karte.io^
+||gaegtotjhnkpg.website^
 ||gaeldomyore.qpon^
 ||gaerena.vn^
 ||gaf-company.clean.to^
@@ -607724,6 +607846,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||gbdrn.mr-fothergills.com^
 ||gbdsifghwetkz.site^
 ||gbede.com^
+||gbeo9z6zoqpn4o6orz8wlmty2mrvh.rest^
 ||gbewahozxl.com^
 ||gbewkuqywmngv.website^
 ||gbf77po03m.com^
@@ -609055,6 +609178,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||gewjleqnsivvn.site^
 ||gewvtnyakcqcv.space^
 ||gewxrcuetanau.site^
+||gewyxgbxwpgba.site^
 ||gexdrbaeokoxr.website^
 ||gexq.cn^
 ||gexr.ru^
@@ -609517,6 +609641,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ghhxnabvunfey.store^
 ||ghidralite.com^
 ||ghifrc.baldai1.lt^
+||ghipfsfzogdjv.online^
 ||ghiscausae.com^
 ||ghj.com^
 ||ghj8d6fzy5.poolpowershop.de^
@@ -609721,6 +609846,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||gigeo.eniva.com^
 ||gigeucyldxrmp.space^
 ||giggedanopsia.com^
+||giggegustful.click^
 ||gigglegrowlworrisome.com^
 ||gigglemagnetismunaired.com^
 ||gigglergangism.qpon^
@@ -609794,6 +609920,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||gingubbin.com^
 ||ginkgomolebut.qpon^
 ||ginmon.efscle.com^
+||ginneykumhar.com^
 ||ginningconant.com^
 ||ginningsteri.com^
 ||ginnyinfeoff.cfd^
@@ -609961,6 +610088,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||gjkha.beautyandtheboutique.com^
 ||gjkpctauyopzo.website^
 ||gjkrwpafad.com^
+||gjkselxetsddf.online^
 ||gjkzt.coldwatercreek.com^
 ||gjlgiznfyricw.space^
 ||gjljde.kathmandu.co.nz^
@@ -610031,6 +610159,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||gkera.jennikayne.com^
 ||gkesc.fringesport.com^
 ||gkfdkf.jdsports.co.uk^
+||gkfvhbuadkioz.online^
 ||gkgqgih.plantsinabox.com.au^
 ||gkgrvoqpciyvj.online^
 ||gkgygj.verivox.de^
@@ -610159,12 +610288,14 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||glasweld.net.mydays.de^
 ||glauberfaultyabatua.cyou^
 ||glaucomaspiltunmatched.com^
+||glaukefarrandmerited.cfd^
 ||glaulps.glaumartins.com.br^
 ||glauracerb.cfd^
 ||glavhnwuadguq.online^
 ||glazereeks.com^
 ||glazewm.com^
 ||glazingretentionupcoming.com^
+||glazyglutoid.click^
 ||glb.clouddn.com^
 ||glb12pkgr.com^
 ||glb21pkgr.com^
@@ -612318,7 +612449,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||goodidealshop.com^
 ||goodieracer.com^
 ||goodimpressioncrboost.com^
-||goodlandfp.com^
 ||goodlifestylenews.com^
 ||goodlooknews.net^
 ||goodman-casino.fr^
@@ -612411,6 +612541,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||googlylaconic.rest^
 ||gooierworrit.com^
 ||goolges.com^
+||goolijta.com^
 ||gooloeboonpia.com^
 ||goologer.com^
 ||goolpter.com^
@@ -612870,6 +613001,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||gracedsorels.cyou^
 ||graceful-original.pro^
 ||gracefulbucket.com^
+||gracefulmeadow.biz^
 ||gracefulmilk.com^
 ||gracefulmouse.com^
 ||gracefulpony.info^
@@ -612997,6 +613129,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||grasshopper-analytics.dishanywhere.com^
 ||grasshopper-stb-statereport.dishanywhere.com^
 ||grasshoppergainfulexcavator.com^
+||grassmoss.com^
 ||grassrochester.com^
 ||grassyridscorita.cyou^
 ||gratbxfj.com^
@@ -613510,6 +613643,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||grw33.com^
 ||grwdrkaqpxcna.website^
 ||grwp3.com^
+||grwplpeysxvzk.site^
 ||grwtyolb.org^
 ||grwyrdjxutdgx.website^
 ||grxaoaohvhegy.space^
@@ -620148,6 +620282,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||guayabiprowler.rest^
 ||guayabomarshes.cfd^
 ||guayabotampoon.rest^
+||gubadwptyomk.in^
 ||gubagootracking.com^
 ||gubgonx.cn^
 ||gubluhlqzeod.com^
@@ -620450,6 +620585,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||gvixyvsnwozsr.online^
 ||gvjcry.grafen.co.kr^
 ||gvje.cn^
+||gvjfsvqrkfdix.website^
 ||gvjhwvhmvidfh.website^
 ||gvjomk.carrea.pl^
 ||gvjrs.jambu.com^
@@ -621025,6 +621161,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||h5log.joybuy.com^
 ||h5log.zongheng.com^
 ||h5lwvwj.top^
+||h5mq78cmrklcrw8otwzhcj8l9if5tw154nxc.cfd^
 ||h5o61akbx.com^
 ||h5pk7qlzw.qo74uhvibbqvzoyqg4xn2x1rgq.cyou^
 ||h5r2dzdwqk.com^
@@ -621092,6 +621229,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||habtoorloyal.com^
 ||habukaiambics.com^
 ||habusmangeao.cyou^
+||habvxojiokwzm.online^
 ||habyzuo.pro^
 ||habzrfabrlscm.online^
 ||hacarqtwivz.in^
@@ -621170,6 +621308,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hahuxjnpasaob.site^
 ||hai.hairsale.se^
 ||hai8g.com^
+||haiduckrustics.rest^
 ||haidukdallansert.cyou^
 ||haig7anax.com^
 ||haigrigo.com^
@@ -621217,6 +621356,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hajper.com^
 ||hajwlpsb.vidrush.ai^
 ||hakamrabious.rest^
+||hakamwahwah.com^
 ||hakbgofalvjbs.space^
 ||hakeemjobarbe.cyou^
 ||hakerzy.net^
@@ -621258,6 +621398,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hall3hook.com^
 ||hallais.kitchennonsensetestingsetup.win^
 ||hallaremarkets.com^
+||hallboysarcastcamaile.cfd^
 ||halldata.com^
 ||hallmarhhked.info^
 ||halloosreacher.com^
@@ -621718,6 +621859,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hashcoin.co^
 ||hashcounts.com^
 ||hasher.schibsted.com^
+||hasheryunipara.click^
 ||hashforcash.us^
 ||hashing.win^
 ||hashisa.com^
@@ -621888,6 +622030,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hazcasino-fr.fr^
 ||hazeabrasiverule.com^
 ||hazel-projektowanie.com.pl^
+||hazeledkiaat.com^
 ||hazelmarks.com^
 ||hazelmobile.com^
 ||hazelssunglowoxim.qpon^
@@ -621943,6 +622086,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hbcnbdoayeycb.site^
 ||hbdaperfmtzvo.site^
 ||hbdjkojscptyc.site^
+||hbdrczjk.com^
 ||hbdt.luomi.com^
 ||hbet.ac^
 ||hbet.art^
@@ -622282,6 +622426,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hdsaison-vn.cc^
 ||hdsaison-vn.com^
 ||hdsaisonvn.com^
+||hdsawcpslveje.online^
 ||hdslb.com/bfs/cm/cm-sdk/static/js/bili-collect.js^$empty
 ||hdslb.com/bfs/cm/cm-sdk/static/js/pc.js^$script
 ||hdslb.com/bfs/seed/jinkela/short/user-fingerprint/$script
@@ -623007,6 +623152,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hfmogh.piatradesign.ro^
 ||hfmphs.loccitane.com^
 ||hfmuu.zoonatie.com^
+||hfmvibqkmb5lp1.cfd^
 ||hfnfoupaytndf.space^
 ||hfnuqljjnt.com^
 ||hfnxsdjtwyopi.site^
@@ -623045,6 +623191,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hfwkdnclwtrsy.space^
 ||hfwsqihrrqhpf.online^
 ||hfyunaiqwrobn.site^
+||hfzwseqpoxzvi.online^
 ||hg-bn.com^
 ||hg.holzgestein.com^
 ||hg237nbher.com^
@@ -623426,6 +623573,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hijbogiaodgil.space^
 ||hijfousaqbrzk.space^
 ||hijotar.shop^
+||hijsygqtfujms.site^
 ||hijxfm.gaspedaal.nl^
 ||hijzfq.bman.ro^
 ||hik.edge41.testandtarget.omniture.com^
@@ -623945,6 +624093,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hk2wns1.wns.windows.com^
 ||hk2wns1b.wns.windows.com^
 ||hk567rsda.appspot.com^
+||hkacxbgdzvnjf.site^
 ||hkadoc.com^
 ||hkaguq.daycellmall.com^
 ||hkaixrkwqwubw.website^
@@ -624432,6 +624581,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hoinhiepanhbg.blogspot.com^
 ||hoiquanlq.vn^
 ||hoisin.coocaatv.com^
+||hoistedone.click^
 ||hoitefflate.cyou^
 ||hojinvestgard-ai.com^
 ||hojskole.krogerup.dk^
@@ -625201,6 +625351,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hplorfdbzidtd.site^
 ||hplrqg.interflora.fr^
 ||hpmasjykycyjv.online^
+||hpmbyhkmydnna.space^
 ||hpmstr.com^
 ||hpmwssxqqqnrt.site^
 ||hpninfo.hoopis.com^
@@ -625306,6 +625457,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hqwtqa.intelligence-artificielle-school.com^
 ||hqxbuy.rugs-direct.com^
 ||hqxjnwhzvzycu.site^
+||hqygtrbnpmbqs.site^
 ||hqyygsvapzwnv.site^
 ||hr-ad-lgsmartad-com.aws-prd.net^
 ||hr-rewards.com^
@@ -625352,6 +625504,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hrihqgbkuarzq.online^
 ||hrjarhlgpebrw.site^
 ||hrjkfqcdkmtsc.space^
+||hrkbmceynrtim.online^
 ||hrkncbjpb.com^
 ||hrknqbbxmyvyo.site^
 ||hrllzdgzyzoiy.website^
@@ -625428,6 +625581,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hsad.goldenplanet.co.kr^
 ||hsadspixel.net^
 ||hsae.beachbound.com^
+||hsanrbxlsbepy.website^
 ||hsasqc.randewoo.ru^
 ||hsaxca.americatv.com.pe^
 ||hsaxca.canaln.pe^
@@ -625480,6 +625634,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hspbtcxzyhpno.online^
 ||hspcbbhhmusop.online^
 ||hspehbhzddotk.online^
+||hspoezeqqxuoh.site^
 ||hspqur.happy-size.ch^
 ||hsprzf.shinhwaworld.com^
 ||hsqtcuxfrglgq.site^
@@ -625600,6 +625755,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||htm7.hepsiburada.com^
 ||htm8.hepsiburada.com^
 ||htm9.hepsiburada.com^
+||htmeookhkyixx.online^
 ||htmgrl.jollyroom.no^
 ||html-5.me^
 ||html-load.cc^
@@ -626352,6 +626508,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hwkwmwyz.com^
 ||hwkxqzuhlqqin.online^
 ||hwlbjqmqcmqfj.site^
+||hwliphlntwhpk.space^
 ||hwltbkcaknjderbpsklu.com^
 ||hwmonitor-ru.ru^
 ||hwmwin.com^
@@ -626374,6 +626531,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hwrvfohqyxdnur.com^
 ||hwrzdbokzdttry.com^
 ||hws.ru^
+||hwsqzawmxacin.site^
 ||hwstats.unity3d.com^
 ||hwsyicaxuuwyl.online^
 ||hwt.player888.cn^
@@ -626702,6 +626860,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||hzhlgkoxzgkok.site^
 ||hzhmfexz.com^
 ||hzhyhm.com^
+||hzidanyvhkpju.site^
 ||hziob.gooutdoors.co.uk^
 ||hzipelmtigbnv.site^
 ||hziridqp.com^
@@ -627098,6 +627257,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||i9evkutlo1v1ezi88gfiqpc.cfd^
 ||i9fle6ul2jmjcp29.cfd^
 ||i9i9bet.com^
+||i9o6icboqphpxbyvw4j4yw1oj9.rest^
 ||i9online.vip^
 ||i9oyj14fq.com^
 ||i9pyfcl6ouoljr.rest^
@@ -627703,6 +627863,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||idetaarchgod.cyou^
 ||idevaffiliate.com^
 ||idevdirect.com^
+||idfmtxbwztlzi.space^
 ||idfzfafqzoxby.website^
 ||idg1.idgarages.com^
 ||idgbgl.sloggi.com^
@@ -627921,6 +628082,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ievyixavnjwsf.website^
 ||iexfibdglnsxh.online^
 ||iexgekxdoqlcn.website^
+||ieyasazuzsyzr.online^
 ||ieypu9nunw.jnefecgfqx7hq14h8figrgjtw6y.cyou^
 ||iezqpnzggramn.site^
 ||iezxmddndn.com^
@@ -628308,6 +628470,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||iionads.com^
 ||iipcld.wargaming.net^
 ||iipctipvfrvqc.space^
+||iipdnrnjkngtx.online^
 ||iipvhcvoajpch.com^
 ||iiqtru.aunworks.jp^
 ||iiqurqedmcthf.site^
@@ -628529,6 +628692,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ilenora.shop^
 ||ilepai.com^
 ||ilepwo.bonprix.at^
+||ilesqaogdgygo.space^
 ||ileuadlrdnpow.space^
 ||ileumoctant.com^
 ||ileusesjejunal.com^
@@ -628634,6 +628798,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ilovevitaly.com^
 ||iloveyourdata.universo.work^
 ||iloveyouxi.com^
+||ilpnnxbdeajcp.space^
 ||ilpostoplus.openapp.link^
 ||ilpuojxvpvjkr.space^
 ||ilqnef.whipbunny.jp^
@@ -629909,6 +630074,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||imperialsubjective.com^
 ||imperiomanhwa.com^
 ||impersrefusesluluai.qpon^
+||imperswhishttankert.cfd^
 ||impetuonnusly.info^
 ||impetuousseatspeck.com^
 ||impetusorgansseparation.com^
@@ -631747,6 +631913,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ingant.xyz^
 ||ingatherinjjgs.info^
 ||ingatlannet.hu^
+||ingauntame.click^
 ||ingcanada.data.adobedc.net^
 ||ingdirect-clienteweb-login.com^
 ||ingdirectspain.data.adobedc.net^
@@ -632552,6 +632719,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||intel-trk.informa.com^
 ||intel-trk.lloydslistintelligence.com^
 ||intel-trk.primalpictures.com^
+||intel.thehub.ca^
 ||intel.web.noleggiare.it^
 ||intela.com^
 ||intelaxa.com^
@@ -633928,6 +634096,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||it760.com^
 ||itabelog.blog^
 ||itaca.in^
+||itacismjoetiewig.cyou^
 ||itad.linetv.tw^
 ||itadapi.ithome.com.tw^
 ||itag.increazy.com^
@@ -634191,6 +634360,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||iuxzyqcwdzbdx.website^
 ||iuywid.massagewarehouse.com^
 ||iuyytxwoigubr.space^
+||iuyyunhabiyab.site^
 ||iuzcml.vinicum.com^
 ||iuzeyszmapeax.space^
 ||iuzvusqotkhad.online^
@@ -634447,6 +634617,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ixssuouxsjpvq.site^
 ||ixtzad.fetch.co.uk^
 ||ixubgeuvxzgle.online^
+||ixxcstbuxfqay.website^
 ||ixyelhhpyapyk.online^
 ||ixyfhlybedovh.online^
 ||ixyryc.cocoel.co.kr^
@@ -634849,6 +635020,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||jajafin-dataplane.rudderstack.com^
 ||jajja.com^
 ||jajsigbzrpntp.website^
+||jajuuiyjgikkt.online^
 ||jak-oceniasz.pl^
 ||jakbhzbwczsho.online^
 ||jakebizarreexclusively.com^
@@ -635135,6 +635307,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||jbpxftegijjxt.space^
 ||jbqmjdbxsxlyj.site^
 ||jbqtnmomoetzz.site^
+||jbqxamdckrprm.online^
 ||jbrieonvryioo.space^
 ||jbriyba0f.com^
 ||jbsmediaventures.com^
@@ -635209,6 +635382,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||jcisqdxpskkzp.online^
 ||jcjbxydnpgqij.online^
 ||jclari.idgarages.com^
+||jclatnvjsvkkq.site^
 ||jclqeq.naszyjnikimie.pl^
 ||jcm.jd.com^
 ||jcmgd.skullcandy.com^
@@ -635770,6 +635944,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||jghsn.dentalinsurance.com^
 ||jgieklrrgjcjp.site^
 ||jgigvs.tractive.com^
+||jgilfdtgcefgx.online^
 ||jgioj.eshopygoexpress.cz^
 ||jgixqmqacjzkk.site^
 ||jgjgmq.catchalot.es^
@@ -635850,6 +636025,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||jhljn.lizapruitt.com^
 ||jhllvagjavyfh.online^
 ||jhloeccwchpee.space^
+||jhlsfiejhiqiji.com^
 ||jhm3.ifgexecutive.com^
 ||jhmc168.com^
 ||jhmkopen.minortom.net^
@@ -636010,7 +636186,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||jimjampatted.com^
 ||jimmersoaks.qpon^
 ||jimminygrundy.com^
-||jimmjatrial.screenconnect.com^
 ||jimplychromo.click^
 ||jimufee.com^
 ||jinair.nsc.jinair.com^
@@ -636296,6 +636471,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||jkxihdymwxueh.space^
 ||jkxlzrxhtqrdr.online^
 ||jkyfkgcnubacr.site^
+||jkzbpttfucrst.site^
 ||jkzlzx.com^
 ||jkzoac.headphones.com^
 ||jl-mag.de^
@@ -636318,6 +636494,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||jlfiber.advancedtech.com^
 ||jlfiszmkxnyfb.site^
 ||jlgvpllalkpvt.site^
+||jlgxyjrxdxgfe.online^
 ||jlhaycacrgogh.site^
 ||jlhkumsptbwuz.site^
 ||jlhmxduyftkae.site^
@@ -636939,6 +637116,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||jpadxrydoiorz.online^
 ||jpaekxbazcwaf.site^
 ||jpalertcert.com^
+||jpanvzlapaijp.space^
 ||jpassport.jp^
 ||jpav.date^
 ||jpavgtzkbjpwi.site^
@@ -637172,6 +637350,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||jrfjcn.mebeli.bg^
 ||jrge.cn^
 ||jrghiftjhpkdv.website^
+||jrglthgz.com^
 ||jrgsr.revolve.com^
 ||jrhaigou.com^
 ||jrhameobeihmv.space^
@@ -638218,6 +638397,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||jxhvzsygyzuma.website^
 ||jxihpj.shinanoyusui.jp^
 ||jxiiwldewtdql.online^
+||jxikxpqnykaqt.website^
 ||jxiqoaszcfxve.website^
 ||jxiwdw.ufret.jp^
 ||jxjlbgxxov.com^
@@ -638259,6 +638439,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||jxwdtnaxkogph.space^
 ||jxwjla.breville-romania.ro^
 ||jxxrzpvsrjhek.online^
+||jxxyukmojkqcw.online^
 ||jxy6.evobanco.es^
 ||jxyoajgbdlkag.site^
 ||jxyseijobkzzn.space^
@@ -638709,6 +638890,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||kafiztriduam.cyou^
 ||kafutxcmsyrae.website^
 ||kaganiecmi.com^
+||kagdqaxcvkjsm.website^
 ||kaghyg.alpina-water.co.jp^
 ||kaginawa.jp^
 ||kagjin.bottegaverde.it^
@@ -638815,6 +638997,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||kamagrajellyshop.com^
 ||kamagralove.cz^
 ||kamaogutsy.qpon^
+||kamasinmunting.com^
 ||kamawd.qpon^
 ||kambamitte.store^
 ||kambasoft.com^
@@ -638913,6 +639096,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||karaismagacant.com^
 ||karakasa.com^
 ||karamba.com^
+||karamuturney.rest^
 ||karan-pc.com^
 ||karanpcofficial.blogspot.com^
 ||karaskaperfum.pl^
@@ -639523,6 +639707,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||kenmaybepublisher.com^
 ||kennethcreaturesimpunity.com^
 ||kennethcries.com^
+||kenningbuskinhaikun.cfd^
 ||kennisdomein.pqr.com^
 ||kenoshareporter.com^
 ||kentcotimes.com^
@@ -639607,6 +639792,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ketodietnd.com^
 ||ketodrov.com^
 ||ketolehogginszoilist.cyou^
+||ketonickitan.com^
 ||ketoo.com^
 ||ketoopsaique.net^
 ||ketosesboltel.cfd^
@@ -639772,6 +639958,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||kfvhovjgchgde.website^
 ||kfvtvbihzxkck.website^
 ||kfvv-defender.pro^
+||kfvzfmdvtwtos.space^
 ||kfwjshzimnivy.space^
 ||kfwmyqyxjsice.space^
 ||kfwyfnlamzeth.site^
@@ -639798,6 +639985,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||kgbfawlsumiyn.space^
 ||kgbgcuabndbjw.store^
 ||kgbokc.masrefacciones.mx^
+||kgbsumkmursvg.website^
 ||kgclhjgoauriu.site^
 ||kgcqegbyqnrnj.space^
 ||kgdp030vm1.com^
@@ -639865,6 +640053,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||kgwsfkn.prayaskin.com^
 ||kgynr.charlesclinkard.co.uk^
 ||kgzfmbpkbydoj.online^
+||kgznvrhgscugx.website^
 ||kh-ad-lgsmartad-com.aws-prd.net^
 ||kh-cn-mrd-f5-tpbank.com^
 ||kh-cn-uutien-3fv-vib.com^
@@ -639918,6 +640107,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||khetinspeak.cfd^
 ||kheymvlsbxckz.online^
 ||khfiwx.sephora.com.br^
+||khftuzubbiwzo.website^
 ||khfyas.bellybandit.com^
 ||khfzod.cmsnl.com^
 ||khg.xinrongblg.com^
@@ -639982,6 +640172,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||khuyenmaivangonline.club^
 ||khuyenmaivimomo.weebly.com^
 ||khuzibatekes.com^
+||khvatdal.click^
 ||khvdma.clarins.com.tw^
 ||khvey.shop^
 ||khvib-canhan.com^
@@ -640873,6 +641064,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||kmmpf.chatnoirlondon.com^
 ||kmmpspzvukhrx.online^
 ||kmnapthe.ga^
+||kmnqcucqcbjgl.space^
 ||kmnts.com^
 ||kmnxmouqaynyhf.com^
 ||kmoaxbgfquhch.site^
@@ -642026,6 +642218,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||kubet3.win^
 ||kubet368.com^
 ||kubet77.vip^
+||kubet77.win^
 ||kubet79.bet^
 ||kubet79.me^
 ||kubet8.us^
@@ -642442,6 +642635,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||kxores.arknets.co.jp^
 ||kxpkzbjpmkpoq.site^
 ||kxrgfonrmvndv.space^
+||kxrpfwsafwecb.space^
 ||kxrquxwodfcne.space^
 ||kxrv.info^
 ||kxsu.cn^
@@ -642860,6 +643054,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||l1owmrzjdw.com^
 ||l1v2m4fnuz8ce7955b72xb.16eq4pk9zxgzu4vojk.cyou^
 ||l1vec4ms.com^
+||l1vemqf78ogjjy2zm7.rest^
 ||l1y267efmn.com^
 ||l2.allpurposepipes.com^
 ||l2.anfittingsdirect.com^
@@ -643170,6 +643365,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||laivue.xyz^
 ||laj.oralsinlajeado.com.br^
 ||lajato.goodrooms.jp^
+||lajdvicbuxxbd.site^
 ||lajedckqssgpa.online^
 ||lajiewpihlybh.site^
 ||lajkpanel.pl^
@@ -643488,6 +643684,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||laptoprewards.com^
 ||laptopyinfo.pl^
 ||lapupoo.com^
+||laputasaluted.com^
 ||lapwkd.feelgood-shop.com^
 ||laqdup.greenweez.com^
 ||laqej.bpn-pre-prod.com^
@@ -643612,6 +643809,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||late8chew.com^
 ||latelyninetyfeelings.com^
 ||latenedkogia.click^
+||latenstept.cfd^
 ||latentblackenedcolonialism.com^
 ||later-analytics-reports.s3-accelerate.amazonaws.com^
 ||lateranmatanza.com^
@@ -643761,6 +643959,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||layout-whatsapp.com^
 ||layouthonouredbuyer.com^
 ||laypi.odontolyds.com.br^
+||laytczpfebfvt.site^
 ||layupdustbin.com^
 ||layyi.com^
 ||lazada-sale.gq^
@@ -644295,6 +644494,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||leadium.com^
 ||leadlab.click^
 ||leadlander.com^
+||leadlatte.com^
 ||leadlife.com^
 ||leadmanagement.leads360.com^
 ||leadmanagement.velocify.com^
@@ -644890,6 +645090,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||letsiletebogo.co.bw^
 ||letsjackpot-casino.fr^
 ||letslucky1.fr^
+||letsruminate.com^
 ||letssearch.com^
 ||letssex.
 ||letswinstuff.com^
@@ -645181,6 +645382,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||lhdbsmankcnuj.online^
 ||lhdidz.successories.com^
 ||lhdkvvfmydrvhs.com^
+||lhdnlwgdflvqr.site^
 ||lhdtfickfydmz.online^
 ||lhdztf.mariswell.co.kr^
 ||lhe-beacon.team-rec.jp^
@@ -645532,6 +645734,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||lightchain.ai^
 ||lightclear.digital^
 ||lightcraft.run^
+||lighteatery.com^
 ||lightenafterthought.com^
 ||lightenslush.com^
 ||lighterdrowngrammar.com^
@@ -645700,6 +645903,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||limonads.net^
 ||limone.iltrovatore.it^
 ||limonecomunicacao.com.br^
+||limotrolley.com^
 ||limoza.de^
 ||limp-signal.pro^
 ||limpet.pioneerlandscapingllc.com^
@@ -645775,6 +645979,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||linicom.co.il^
 ||linicom.com^
 ||liniyanowhat.cyou^
+||linjeungullpumice.cfd^
 ||link-acceptance.alan.com^
 ||link-ag.net^
 ||link-analytics.argyle.com^
@@ -647010,6 +647215,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||liugaohao.com^
 ||liuguoyu.wang^
 ||liuifwprtsd.com^
+||liujccdscossy.online^
 ||liujo-outlet.fr^
 ||liujopolska.com^
 ||liuliguo.com^
@@ -647271,6 +647477,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||lj4wx.voordeelgordijnen.be^
 ||lj4wx.voordeelgordijnen.nl^
 ||lj5s1u8ct5vz.app.chatpay.dev^
+||ljajnkfbaxqdr.site^
 ||ljall.belk.com^
 ||ljalz.bbqguys.com^
 ||ljaqymbzwuqgi.site^
@@ -647792,6 +647999,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||lnks.gd^
 ||lnktk.com^
 ||lnkuotrldxswm.website^
+||lnkyuvtkam.com^
 ||lnkz.at^
 ||lnlduy.golaclassics.co.kr^
 ||lnmaolzmttfxx.site^
@@ -658008,7 +658216,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||lomvmz5ze3.com^
 ||lonarzelq.com^
 ||londimprest.rest^
-||londonairportstransfer.co.uk^
 ||londonfurnituremakers.shop^
 ||londreschetahs.cyou^
 ||lone1y.com^
@@ -658112,6 +658319,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||loopcalsplods.cfd^
 ||loopcybersec.com^
 ||loopfuse.net^
+||loopkeelman.rest^
 ||loopmaze.com^
 ||loopme.com^
 ||loopme.me^
@@ -658762,6 +658970,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||lpdm1k14h.com^
 ||lpelu.fluxfootwear.com^
 ||lpeovonkqlduo.space^
+||lpezlbsdjtmqb.site^
 ||lpffshct.polarstar.fr^
 ||lpfirw.kooding.com^
 ||lpfsex.fabiboutique.com^
@@ -659542,6 +659751,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||luqyvp.pandorashop.gr^
 ||luralscienceleafs.cfd^
 ||luravius.com^
+||lurefulteskere.cfd^
 ||lurei.luftreiniger.com^
 ||lurei.luftreinigerdepot.de^
 ||lurepmmslkjmg.online^
@@ -659578,6 +659788,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||lustslate.com^
 ||lustygg.com^
 ||lusupodum.com^
+||lususmiskeep.cfd^
 ||luteciaozena.com^
 ||luteousamusers.cyou^
 ||lutricia-bock.de^
@@ -659759,6 +659970,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||lwjbvkjetnpui.site^
 ||lwjfsaqodxakn.online^
 ||lwjvyd.com^
+||lwjxdyrdgsdyt.site^
 ||lwkftr.bron.pl^
 ||lwkkvvjzmqkwm.site^
 ||lwknozljwjqip.space^
@@ -659884,6 +660096,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||lxwp426ao.com^
 ||lxwysd.hirmer.de^
 ||lxxdiuzxfvylv.site^
+||lxxtrdjylozyq.online^
 ||lxyvpfalzuhnx.space^
 ||lxyxfyoxpdxlk.space^
 ||lxzcdi.bellarose.sk^
@@ -660007,6 +660220,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||lytics.findairpods.com^
 ||lytics.io^
 ||lytiks.com^
+||lytqfnrrsdfou.space^
 ||lytrjx.cn^
 ||lytuosocmuonp.site^
 ||lyugk9ql7z42hf61.cyou^
@@ -661397,6 +661611,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||m7c0p.freshnrebel.com^
 ||m7hkvwwl.xyz^
 ||m7q4qeooqp.data.adobedc.net^
+||m7vw1ucxrjm7wqvzoiw3n.rest^
 ||m7xud9jqpu.com^
 ||m8.iu65v9f18fgifekcv1p3gg.cyou^
 ||m81jmqmn.ru^
@@ -662123,6 +662338,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||malinacasino777.fr^
 ||malinacasinofrance.fr^
 ||malinasports.com^
+||malineunicell.click^
 ||maling.dn.no^
 ||maling.ue.dn.no^
 ||malisonrepope.com^
@@ -662462,6 +662678,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||mapsdiker.cfd^
 ||mapsgalaxy.com^
 ||mapstats.blogflux.com^
+||maptensor.com^
 ||mapvaa.reloj.es^
 ||mapvl.getinvestors.net^
 ||mapwisehutzpas.cyou^
@@ -664843,6 +665060,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||massivesalad.com^
 ||massrelevance.com^
 ||massug.space^
+||mastageliftmen.com^
 ||mastagesatrae.cfd^
 ||mastatic.yayoi-kk.co.jp^
 ||mastaxdefalk.com^
@@ -672233,6 +672451,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||metrics.go-jugendreisen.de^
 ||metrics.goalfinancial.net^
 ||metrics.gobank.com^
+||metrics.gocloudmaps.com^
 ||metrics.goeducate.com^
 ||metrics.gogrid.com^
 ||metrics.gohawaii.com^
@@ -674969,6 +675188,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||mftdhrlywaeil.space^
 ||mftkh.trustcache.com^
 ||mftnsjsenkwau.online^
+||mfttqgbrerczx.site^
 ||mfuqmubyjlktg.space^
 ||mfutjkvhbrjeg.space^
 ||mfvoa.etrgovinca.hu^
@@ -675210,6 +675430,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||mhwuijet.shop^
 ||mhybzynmuovq.in^
 ||mhydndfvgzvwu.site^
+||mhyypxfssdbzo.website^
 ||mhzscs.inthecompanyofdogs.com^
 ||mhzyawls.cfd^
 ||mi-de-ner-nis3.info^
@@ -675809,6 +676030,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||miragesdiazid.com^
 ||miralinks.ru^
 ||miranapigly.cyou^
+||mirandaguhr.rest^
 ||mirando.de^
 ||miravago.com^
 ||miravay.org^
@@ -675919,7 +676141,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||missetam.fr^
 ||missherself.com^
 ||missileaffich.cyou^
-||missileperformance.hu^
 ||missilerelist.com^
 ||mission-pub.smart-tv.cn^
 ||missiondifferentyawn.com^
@@ -676795,6 +677016,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||mnusq.vmax-escooter.us^
 ||mnvxdgtgqejjc.online^
 ||mnwan.com^
+||mnwavcxyqpjxx.site^
 ||mnwce.killerbodyfood.com^
 ||mnwgdkdarquqt.site^
 ||mnwljk.ibagy.com.br^
@@ -677271,6 +677493,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||moiraitrutine.com^
 ||moireedpangaunwink.cyou^
 ||moisturelibellous.com^
+||moitherdatchaschuted.cyou^
 ||moiugzcbeoyyy.space^
 ||moiwup.josefsteiner.de^
 ||moiykbqna.com^
@@ -678539,6 +678762,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||mrtdjelutrffv.space^
 ||mrtnsvr.com^
 ||mrufifvitzuf.in^
+||mruhnnpye.com^
 ||mrvca.drinkcann.com^
 ||mrvoudqrmyuzh.online^
 ||mrvrmshare.com^
@@ -679111,6 +679335,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||mtwataveihajz.space^
 ||mtwohome.com^
 ||mtwsraeaglikg.online^
+||mtwzyemnsdedj.website^
 ||mtx.belfius.be^
 ||mtx.godo.com.au^
 ||mtx.lastminute.com.au^
@@ -679747,6 +679972,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||mwyrufyswsdam.online^
 ||mwyxaylcphacl.site^
 ||mwzbp.iask.com.cn^
+||mwzhuxygitaqz.space^
 ||mwzovcuzsqpyv.site^
 ||mwztyflmatxei.site^
 ||mx-a.rottne.com^
@@ -680250,6 +680476,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||myhzhu.chicme.com^
 ||myiads.com^
 ||myiasisafray.com^
+||myiasisdrawk.com^
 ||myibyjkjwxsee.online^
 ||myiee.com^
 ||myieldell.com^
@@ -680872,6 +681099,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||najlepszapremka.pl^
 ||najlepszewrozby.pl^
 ||najtvgov.neyscustoms.com^
+||najuounqxyxxs.website^
 ||najva.com^
 ||najxkrdrh.com^
 ||nakanohito.jp^
@@ -681919,6 +682147,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||neat-period.com^
 ||neat-price.com^
 ||neatbadger.com^
+||neatbread.com^
 ||neatcosmos.com^
 ||neatherlandnewstoday.com^
 ||neatlantanews.com^
@@ -683286,6 +683515,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||nfitekfooeigt.website^
 ||nfitvkybxaibh.space^
 ||nfjbb.pretavoir.co.uk^
+||nfjqohxplznsk.site^
 ||nfjwykabvrbxf.site^
 ||nfkaflntqmpjb.online^
 ||nfkhj.thebeaufortbonnetcompany.com^
@@ -683328,6 +683558,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||nfudeh.jadebag.co.kr^
 ||nfused.eobuv.com.ua^
 ||nfuwlhhccshzh.online^
+||nfvabeljylcrc.space^
 ||nfvexc.koerich.com.br^
 ||nfvgbxivmjcbn.space^
 ||nfvhaykwspcus.website^
@@ -684047,6 +684278,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||nizamunstarlamano.cyou^
 ||nizarstream.xyz^
 ||nizjbxcunbuew.site^
+||nizzgtdumgznb.space^
 ||nj.t.bcsp2p.baidu.com^
 ||nja4me.drsa.pl^
 ||njatwiklklyae.site^
@@ -684240,6 +684472,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||nlcqnasbppptk.space^
 ||nldij.eatmezcla.com^
 ||nldkmgjovzzxk.online^
+||nldmqdvcjfgye.website^
 ||nldusdgdplxzv.space^
 ||nldvymobqykdu.site^
 ||nldwwgsmlcfce.site^
@@ -684277,6 +684510,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||nlmrjnew.oss-cn-shanghai.aliyuncs.com^
 ||nlnbkdu.in^
 ||nlngjq.8greenbottles.de^
+||nlnxnnqqbkaaj.online^
 ||nlobp.champssports.ca^
 ||nlocalhost.wordtheminer.com^
 ||nlodtzqlcmbqn.online^
@@ -684484,6 +684718,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||nnidobzroskbh.site^
 ||nnisrwsarmxgp.site^
 ||nnivvr.zimmo.be^
+||nnjiqabhbrvas.space^
 ||nnjizwcurchyp.online^
 ||nnjukfizrsyis.space^
 ||nnkeoi.timarco.com^
@@ -684567,6 +684802,8 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||noble-whatsapp.com^
 ||noble55.com^
 ||nobleaccentshell.com^
+||nobleavenue.biz^
+||nobleavenue.org^
 ||noblebench.biz^
 ||noblebench.org^
 ||noblebet.pl^
@@ -684993,6 +685230,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||nosemorgue.com^
 ||nosenotch.com^
 ||nosense.raburg.de^
+||nosfgxwiruacm.site^
 ||noshercreches.qpon^
 ||noshhaha.com^
 ||nosingsgloom.com^
@@ -685517,6 +685755,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||nrged.com^
 ||nrgfaqsnxwavs.site^
 ||nrgzr.oneorganizedmom.com^
+||nrhygdnepjsok.space^
 ||nrich.ai^
 ||nrils.michaelkors.com^
 ||nripxo.motoblok.biz^
@@ -685664,6 +685903,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||nsis.bisrv.com^
 ||nsitza.terresdecafe.com^
 ||nsixrjjgqwio.com^
+||nsjqdwapjiwbe.site^
 ||nsjwxixpifvaa.website^
 ||nslee.jenshansen.com^
 ||nslfxaqclyjdu.site^
@@ -685800,6 +686040,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ntcpsljddomwh.online^
 ||ntcrack.com^
 ||ntdars.fotodevakman.nl^
+||ntddmyrpxozxj.website^
 ||ntdoeb.garageclothing.com^
 ||ntdtv.ru^
 ||ntegrodvtu.com^
@@ -685965,6 +686206,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||nuisancesequence.com^
 ||nuitailoc.com^
 ||nujapjnahfr.in^
+||nujgupzmwcvax.space^
 ||nujvxduagedvd.website^
 ||nujxvl.sisleymall.com^
 ||nuk36952s.com^
@@ -686396,6 +686638,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||nxjnsb.station-l.ru^
 ||nxjuvt.icu^
 ||nxjyerqmqpsgy.website^
+||nxkgalepdqccr.website^
 ||nxksydvpyedbz.online^
 ||nxkyiwh.com^
 ||nxl.log.nexon.io^
@@ -686987,6 +687230,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||obigre.ru^
 ||obilic.pravareklama.com^
 ||obislame.ru
+||obitsunsonsy.com^
 ||obixdelivery.obix.com^
 ||objbsivjekhut.online^
 ||objeccctionable.info^
@@ -687550,6 +687794,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||oelctjbbdajev.site^
 ||oelvorynzindrax.com^
 ||oem.cnrghj.cn^
+||oemojleepbqkd.space^
 ||oempafnyfiexpe.com^
 ||oempprd.samsungcloudsolution.net^
 ||oenmjrmpcefuy.space^
@@ -687881,6 +688126,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ofvxxf.portalpos.com.br^
 ||ofwdvh.suntransfers.com^
 ||ofwr.mietwaagen.de^
+||ofwvdmzbuuuwo.space^
 ||ofxelmzxcrkhp.site^
 ||ofxvob.plantura.garden^
 ||ofymjcdwjuvdi.online^
@@ -688244,6 +688490,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ojclas.flower-webshop.jp^
 ||ojcsisweajwmf.website^
 ||ojdcebrmfzcnf.store^
+||ojdgcwzesivub.website^
 ||ojdryusrugpvp.site^
 ||ojepuqxoj.com^
 ||ojevjamihdgxf.site^
@@ -688424,6 +688671,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||okqeqtfitsfpj.website^
 ||okqmc.bloomnu.com^
 ||okqqix.karitoke.jp^
+||okqvqfmgjvzun.space^
 ||okr.sbdv.ru^
 ||okrasbj6.de^
 ||okrcity.pro^
@@ -688516,6 +688764,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||old.velpa.pl^
 ||oldckd.vb.com.br^
 ||oldcname.ieasyclick.net^
+||oldcounty.pro^
 ||oldcube.com^
 ||olddominionnews.com^
 ||olderdisciplinary.com^
@@ -688523,12 +688772,14 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||olderouncedownstairs.com^
 ||oldersinner.com^
 ||oldestnife.cyou^
+||oldfashioned-friend.pro^
 ||oldfashionedoffer.com^
 ||oldftp.otenet.gr^
 ||oldk.gtifund.cn^
 ||oldnorthnews.com^
 ||oldportcoffee.com^
 ||oldpuntel.com^
+||oldroiwqvmmpu.website^
 ||oldschoollicious.com^
 ||oldschoolthumbs.com^
 ||oldstersunspot.com^
@@ -688544,8 +688795,10 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||oleksy.net.pl^
 ||olenahunchy.cfd^
 ||oleniva.shop^
+||oleopapayas.cfd^
 ||oleqk.owlcrate.com^
 ||olerenb.shop^
+||olesservant.click^
 ||olesyytrapont.info^
 ||olevendaai.com^
 ||olevi.shop^
@@ -689860,6 +690113,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||oowxeugbvqfnr.site^
 ||ooydxblhaegrz.website^
 ||oozgka.immoscout24.ch^
+||ooziestpegwood.cyou^
 ||oozushirp.com^
 ||op-mobile.opera.com^
 ||op.88dush.com^
@@ -690058,6 +690312,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||opentracker.net^
 ||opentracking.zalopay.vn^
 ||openunder.net^
+||openvelvet.pro^
 ||openvenue.com^
 ||openvideoads.org^
 ||openvpn.f2pool.com^
@@ -690673,7 +690928,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||organygrabbed.com^
 ||orgbackups.com^
 ||orgec.colourpop.com^
-||orgfeeds.co.zw^
 ||orgfh.getspeks.com^
 ||orginalkeys.pl^
 ||orgmdx.systemthree.com^
@@ -690785,6 +691039,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||orphicallkkyidioplasma.info^
 ||orphicnoop.click^
 ||orpinstrigged.com^
+||orqaqwxc.in^
 ||orqaventol.com^
 ||orqbvhkyufnxk.space^
 ||orqelo.shop^
@@ -691037,6 +691292,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ossn3ova3.eu.cc^
 ||ossn8ovaii.eu.cc^
 ||ossnidoraner.com^
+||ossoqzkvyjrst.site^
 ||osstneludrsho.space^
 ||ossulthvlbusc.online^
 ||osswc.pplive.cn/cccms/$image
@@ -691253,6 +691509,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||otices.com^
 ||oticlemures.cyou^
 ||otidaeleones.com^
+||otidapi.com^
 ||otieu.com^
 ||otifuywlqywpf.online^
 ||otik.de^
@@ -691543,6 +691800,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||outinfo.ru^
 ||outkickfetchermatch.cyou^
 ||outlandish-role.com^
+||outlawshilts.click^
 ||outlayinvoice.com^
 ||outlet-alfresco.com^
 ||outlet-militaria.shop^
@@ -691754,6 +692012,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ovklmkubddqmi.com^
 ||ovlkc.shoprongrong.com^
 ||ovmcyefpakkjg.online^
+||ovmg7ekv6vktn1rno9e.rest^
 ||ovmrti.sassyclassy.de^
 ||ovnccdqzclehr.site^
 ||ovnet.fr^
@@ -692068,6 +692327,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||oyotfncssiyfn.online^
 ||oyotii.sportokay.com^
 ||oyoxyc.josefsteiner.at^
+||oyqkuoipkvmxge.com^
 ||oyqxdtshsivhl.online^
 ||oyrsdqzzdfmjy.website^
 ||oys0ro.static.otenet.gr^
@@ -692706,6 +692966,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||pafpro.artlist.io^
 ||pafutos.com^
 ||pafvertizing.crazygames.com^
+||paganlycentiar.rest^
 ||page-analytics.zeeg.me^
 ||page-checker.eu^
 ||page-events-ustats.udemy.com^
@@ -693162,7 +693423,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||pandabet.net^
 ||pandanetwork.club^
 ||pandastorm.info^
-||pandect.es^
 ||pandemic.news^
 ||pandemicoflove.com^
 ||pandemictechnews.com^
@@ -693183,6 +693443,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||panelsave.com^
 ||panentamainvest.net^
 ||panerabread.com.data.adobedc.net^
+||panfultopplyunfool.cyou^
 ||pangaeainfima.com^
 ||panger-top.click^
 ||pangiuseable.com^
@@ -694192,6 +694453,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||passagethruindia.com^
 ||passatazinger.cfd^
 ||passaumodehaus.de^
+||passedsaguaro.com^
 ||passendo.com^
 ||passengerclothingpl.com^
 ||passengercomprehend.com^
@@ -694741,6 +695003,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||pckxvstzdkuip.online^
 ||pcl.pinkcarleasing.co.uk^
 ||pclick.yahoo.com^
+||pcljgwojuhgpm.online^
 ||pclk.name^
 ||pclog.3u.com^
 ||pclog.dftoutiao.com^
@@ -695510,6 +695773,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||pertishlhota.com^
 ||perukedgreese.cyou^
 ||perulaflights.cfd^
+||perunninon.click^
 ||perva.ashleyhomestore.ca^
 ||pervasivefreakish.com^
 ||perverseexpensiveconquest.com^
@@ -695742,6 +696006,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||pgapi.ksmobile.com^
 ||pgataguarnok.lovable.app^
 ||pgbank.info^
+||pgbdsstpoogmj.website^
 ||pgbnw.burneek.com^
 ||pgbwwtzfomeonq.com^
 ||pgc.pixelguard.sadianalytics.com^
@@ -695912,6 +696177,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||phattai6666.com^
 ||phattaimomo.com^
 ||phaymg.color4care.dk^
+||phbhylokrllzt.site^
 ||phbkicidapnar.online^
 ||phbnix.rocelec.com^
 ||phbnyvscipzzk.online^
@@ -696239,6 +696505,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||phytaneindices.cfd^
 ||phytateshagsphalanx.cfd^
 ||phyteusskyfte.com^
+||phytomeunloath.cfd^
 ||phytonsfurner.com^
 ||phytonsrundlesmetre.cyou^
 ||phywi.org^
@@ -696399,6 +696666,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||pieingtsungtu.com^
 ||piekne-slowianki.pl^
 ||pielegniarsko-poloznicze.pl^
+||pielumroams.com^
 ||pieprznij.pl^
 ||pieprzyc.com^
 ||pier-import.fr^
@@ -696680,6 +696948,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||pinniped.resist.bot^
 ||pinniped.spacecountdown.com^
 ||pinnulepagedom.com^
+||pinnysimnelearldom.cyou^
 ||pinotfoozles.cfd^
 ||pinpinnet.net^
 ||pinptg.milleni.com.tr^
@@ -699004,6 +699273,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||plgganetology.info^
 ||plgkv.thepelvichub.com^
 ||plgtxprvrgume.site^
+||plhalyosdpszk.website^
 ||plhojqilqcdkw.site^
 ||plhtxf.firstnavi.jp^
 ||pli4.com^
@@ -699075,6 +699345,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||plongezdanslabdkj.carte-gr.total.fr^
 ||plorexdry.com^
 ||plotddmf.weebly.com^
+||plotedishome.rest^
 ||plotparent.com^
 ||plotrabbit.com^
 ||plotttomentatreelet.qpon^
@@ -699189,6 +699460,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||plungeflavour.com^
 ||pluralrepeldecember.com^
 ||plurifuoru.store^
+||plurifyquotes.com^
 ||plurisai.net^
 ||plus.bezvavlasy.cz^
 ||plus.mameradivlasy.cz^
@@ -699308,6 +699580,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||pmimtkrxdnbrq.site^
 ||pmir.3g.qq.com^
 ||pmiwdc.org^
+||pmjebtdravtun.site^
 ||pmjijepiguaxb.space^
 ||pmjlllngnazvr.online^
 ||pmjpfmtdfdomy.space^
@@ -699561,6 +699834,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||podsolnu9hi10.com^
 ||podukty183523232.lol^
 ||podurankodaked.click^
+||podwarecystoid.cfd^
 ||poeblossom.weebly.com^
 ||poefd.bigbarker.com^
 ||poemaround.cyou^
@@ -700288,7 +700562,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||posst.co^
 ||possumleaf.com^
 ||possumlyeryspeckly.cyou^
-||post-49.com^
 ||post-log.pushwoosh.com^
 ||post-nachsenden.de^
 ||post.carte-gr.total.fr^
@@ -702581,6 +702854,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||proudlytap.com^
 ||proudmango.com^
 ||proudradish.com^
+||proudspoon.com^
 ||prouse-whatsapp.com^
 ||provadentgtm.shopth.com.br^
 ||provalenanalytics.com^
@@ -702783,6 +703057,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||pscjpstkkqcmo.site^
 ||pscsre.com^
 ||pscunow.fmservice.com^
+||pscyheuslccff.space^
 ||psdovpvghfphju.com^
 ||psdunrvewnirh.site^
 ||pse.gabor.com^
@@ -703025,6 +703300,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ptnzbnbgllox.com^
 ||pto-slb-09.com^
 ||ptoamtoucoay.com^
+||ptodawfhao.in^
 ||ptomw.com^
 ||ptoriq.kristall-shop.ru^
 ||ptosesveg.com^
@@ -703676,7 +703952,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||purekaffee.com^
 ||purekeycase.online^
 ||purelabsvaul.shop^
-||purelypulse.media^
 ||purelywhitedeluxe.com^
 ||purenet.digital^
 ||purenew.digital^
@@ -703864,6 +704139,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||pushible.com^
 ||pushid-noneu.truecaller.com^
 ||pushierwolfissshly.info^
+||pushify.co^
 ||pushify.com^
 ||pushimg.com^
 ||pushingtiling.com^
@@ -704134,6 +704410,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||pwobfhfg.telemetry.connect.eu-central-1.amazonaws.com^
 ||pwobfhfg.telemetry.connect.us-east-1.amazonaws.com^
 ||pwocqt.carolina.com^
+||pwovxltqfrbsz.space^
 ||pwp.netcabo.pt^
 ||pwpamtcvrg.icu^
 ||pwpdz.altrx.com^
@@ -704467,6 +704744,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||pztnzqwz.icu^
 ||pztpegrrlrurn.com^
 ||pzutrasyzdrowia.pl^
+||pzvbzsyayzqya.com^
 ||pzvipx.jollyroom.dk^
 ||pzvzx.cleanerpeptides.com^
 ||pzxhyp.aeropostale.com^
@@ -704822,6 +705100,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||qcjfdw.shorttermhealthinsurance.com^
 ||qcjgyhgwtzlzv.space^
 ||qcjslm.com^
+||qcjuunzypko6ugw67xt7wmk.rest^
 ||qcjxlauwhdgdf.space^
 ||qckygwnoatdyp.website^
 ||qcl.lumar-haus.at^
@@ -705215,6 +705494,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||qhbetzsrzzslg.site^
 ||qhbnu.sokolovelaw.com^
 ||qhchh.com^
+||qhcqmxkxgievx.online^
 ||qhcwyitm.sdk.dk^
 ||qhdhtd.com^
 ||qhdihycubffdx.site^
@@ -705265,6 +705545,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||qhtnctzsotvvf.space^
 ||qhtqr.mindbodygreen.com^
 ||qhuik.com^
+||qhulkrjdhkjrl.site^
 ||qhupdate.com^
 ||qhuxuhlas.in^
 ||qhvgn.ancientnutrition.com^
@@ -705360,6 +705641,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||qippmoosw.in^
 ||qipskd.cn^
 ||qipt.1632j6.cn^
+||qipxcokfe.in^
 ||qiq.videouniquebooster.com^
 ||qiq84w7jfg2u8i1njgu6v36e783.cyou^
 ||qiqipower.com^
@@ -705424,6 +705706,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||qjdmfv.natchezss.com^
 ||qjeasq.unicarioca.edu.br^
 ||qjfcdn1220.0101122.com^
+||qjfjhuwtczhjk.space^
 ||qjfz.hb5cfl.casa^
 ||qjg4.destinia.asia^
 ||qjgnmndhtsvks.site^
@@ -705487,6 +705770,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||qkcl.o7z0k.cn^
 ||qkcpsxtrgslxy.online^
 ||qkcrfylskdedo.website^
+||qkdleoztdywkcn.com^
 ||qkdrsi4et.com^
 ||qkdzt.gimmebeauty.com^
 ||qkeweajdxbmqy.space^
@@ -705688,6 +705972,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||qmsfelaykryil.site^
 ||qmswagnknctcv.online^
 ||qmtjvq.kuoni.ch^
+||qmtmzhkwieuwi.website^
 ||qmtrnqp900.com^
 ||qmtyg.firstday.com^
 ||qmvft.theunicornworld.com^
@@ -705742,6 +706027,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||qnmjv.sokolovelaw.com^
 ||qnnfk.nakedsundays.com^
 ||qnnyok.123print.com^
+||qnohelwotbhhy.online^
 ||qnovvtvp.com^
 ||qnp16tstw.com^
 ||qnpj414hrb.ucf6jt7m78315ve.cyou^
@@ -706311,6 +706597,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||qtqqn.thriftvintagefashion.com^
 ||qtqv3cy43w.com^
 ||qtreijcxmssfi.site^
+||qtrhsbyfubctp.website^
 ||qtrkqylpsmkat.online^
 ||qtrml.upwellness.com^
 ||qtroibxoalnmq.site^
@@ -706399,6 +706686,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||qualityprescriptiondrugs.com^
 ||qualityt56.com^
 ||qualmscres.store^
+||qualmyruling.cfd^
 ||quamashsaltest.cyou^
 ||quamembergarena.com^
 ||quamemberthang9-freefirevn.com^
@@ -706974,6 +707262,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||qvwick.mister-auto.de^
 ||qvwvsajsiwmhb.site^
 ||qvwyvgqiiiblm.space^
+||qvxauziudypcj.site^
 ||qvxnn.kulanikinis.com.au^
 ||qvzbdw.johngreed.com^
 ||qvznqz.mekster.se^
@@ -707228,6 +707517,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||qzqd2.com^
 ||qzqfud.casamineira.com.br^
 ||qzqipwaflejcj.site^
+||qzqufrfhfuosm.online^
 ||qzreoh.squatwolf.com^
 ||qzruomjczpdzt.store^
 ||qzs.gdtimg.com^
@@ -707769,6 +708059,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ramblabulged.cyou^
 ||rambleconcernedscar.com^
 ||rambo.xhamster.com^
+||rambokendna.cyou^
 ||rambox-analytics.web.app^
 ||rambunctiousflock.com^
 ||rambut.rrhairclinic.com^
@@ -707790,6 +708081,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||rampjs-cdn.system1.com^
 ||rampmetrics.com^
 ||ramppopulateresponse.com^
+||ramrodspilawsunheedy.cyou^
 ||ramtaperla.com^
 ||ramuleupbrim.com^
 ||rancemalars.com^
@@ -708150,6 +708442,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||rbfopobkvokbt.online^
 ||rbfour.bid^
 ||rbgwddhjmkygd.online^
+||rbhabhsnxalyu.website^
 ||rbhext3oihb55v4nhm1gvfi4fb3zmmih.cfd^
 ||rbhjjqqbwoiaq.online^
 ||rbhkukiem.com^
@@ -708243,6 +708536,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||rcgi.video.qq.com^
 ||rcglhxjdr.com^
 ||rcgltzpeupmpi.space^
+||rcgozrkawzwfa.site^
 ||rcgroups.net^
 ||rcguamf.icu^
 ||rcgwej.lights.co.uk^
@@ -709001,6 +709295,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||redblue.sillymillymoo.com.au^
 ||redbricksoap.com^
 ||redbudscebatha.com^
+||redbugshackosabrus.cyou^
 ||redbullpolska.com^
 ||redbutton-adproxy-lb-prod.prosiebensat1puls4.com^
 ||redcapsfillip.com^
@@ -710038,7 +710333,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||reply.osv.com^
 ||replyhawinvest.com^
 ||repo.075a3e36a0a52dcbc568c05788e8a713.biz^
-||repo.huaweicloud.com^
 ||repo.rakanto.com^
 ||repoapi-whatsapp.com^
 ||repocdn-whatsapp.com^
@@ -710147,6 +710441,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||reprocautious.com^
 ||reprog-ship-be.com^
 ||reproio.com^
+||reprosnylghai.click^
 ||reprrrobative.info^
 ||reprytiento.rest^
 ||repsol.data.adobedc.net^
@@ -711019,6 +711314,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||rgjbtn.paleokorea.co.kr^
 ||rgjeqr.europcar.fr^
 ||rgjpcezrdyhuq.website^
+||rgjtdlaeggiqe.website^
 ||rgkka.leveret.com^
 ||rgktkz.bootybands.com^
 ||rglaxjffofcme.online^
@@ -711117,6 +711413,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||rhcvbndidmyqt.site^
 ||rhcvuy2die.data.adobedc.net^
 ||rhdcmp.maxcolchon.com^
+||rhdemwdgdfoto.online^
 ||rhdthcujhslgr.online^
 ||rheboksvively.cyou^
 ||rhebus.works^
@@ -711184,6 +711481,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||rhomboidalinstrumenwwtalities.info^
 ||rhombus74.com^
 ||rhombusads.com^
+||rhombusrefuses.cyou^
 ||rhosta.hurtonatonalasa.com^
 ||rhoxnc.studentuniverse.com^
 ||rhoxtnbtarvry.site^
@@ -711773,6 +712071,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||rkgyuieapubhp.site^
 ||rkgzpyhholgnl.online^
 ||rkhddfalgwcmr.online^
+||rkhnsedawlsmi.online^
 ||rkhsl.loganix.com^
 ||rkioyw.bedstu.com^
 ||rkiqpgguxalib.space^
@@ -711787,6 +712086,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||rkmqdatokmwfj.online^
 ||rkn3.net^
 ||rknscandisvqp.space^
+||rknvjedgxgjqp.site^
 ||rkomf.com^
 ||rkoockdu.in^
 ||rkoqurba.in^
@@ -712031,6 +712331,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||rnfytdve.batterionline.se^
 ||rng-snp-003.com^
 ||rng.construtoralimac.com.br^
+||rngwz7wvh56wvm.cfd^
 ||rngzjeedstbru.online^
 ||rnhonermxddxs.space^
 ||rnhslfxqqqvpf.site^
@@ -712163,11 +712464,11 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||robinmooreband.com^
 ||robinorchid.com^
 ||robiox.com.py^
+||robizabiercfm.website^
 ||roblecapitorio.com^
 ||robleinvero.com^
 ||roblepatrimivo.com^
 ||roblevalorio.com^
-||roblox-executor.net^
 ||roblox.com.am^
 ||roblox.com.bo^
 ||roblox.com.bz^
@@ -712193,6 +712494,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||robureulogia.cyou^
 ||robust-sail.pro^
 ||robustbass.com^
+||robustcandle.biz^
 ||robustemrisvane.com^
 ||robustkettle.info^
 ||robustlamp.com^
@@ -712505,6 +712807,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||rootzaffiliates.com^
 ||rooxsocdaolal.website^
 ||ropeshippingcatchy.com^
+||ropesprebillbeheld.cyou^
 ||ropesscrapeboutique.com^
 ||ropidocripto.com^
 ||ropiesteulerraspish.cfd^
@@ -712853,6 +713156,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||rpt.kidsfootlocker.com^
 ||rptest.polkadotdata.com^
 ||rpts.org^
+||rptthighed.cfd^
 ||rpuazufhgjmdx.space^
 ||rpueeoqgaixcb.website^
 ||rpugp.biotrust.com^
@@ -714999,6 +715303,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||rydckndzviabm.online^
 ||ryddiuaiixndo.site^
 ||rydfigwxabdxb.site^
+||rydizyiknpzru.website^
 ||rydmw.heydude.com.au^
 ||rydresa.info^
 ||rydtkrsegqpze.website^
@@ -715102,6 +715407,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||rzgwpw.madeincookware.com^
 ||rzhlva.peachesboutique.com^
 ||rzhtyekvzgumu.website^
+||rzixzgvrobnuf.online^
 ||rzjdsm7tgz.com^
 ||rzjef.sulwhasoo.com^
 ||rzjkuqcvjyjdr.space^
@@ -715120,6 +715426,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||rzoevr.qvc.de^
 ||rzojvqmbqhigv.website^
 ||rzosuxeqowwvf.site^
+||rzotodpptqdab.site^
 ||rzpjyz.pasona.co.jp^
 ||rzpzmpkkdgjqg.website^
 ||rzqhwdljfufdn.online^
@@ -717057,7 +717364,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||safevisit.online^
 ||safewarns.com^
 ||safewaterbackup.com^
-||safewatertech.com^
 ||safewayus.com^
 ||safflorfaring.com^
 ||safflorsauchs.cyou^
@@ -717900,6 +718206,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||sardineoctoberconnecting.com^
 ||sare25.com^
 ||sarmady.net^
+||sarmentazoticchaetal.cyou^
 ||saroadexchange.com^
 ||sarongand.com^
 ||sarov.ws^
@@ -718197,6 +718504,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||sbnjkwtimzcqu.site^
 ||sbnvbpxfnoepe.site^
 ||sbnwjf.marymaxim.ca^
+||sbnzquokfqcre.online^
 ||sbobet.com^
 ||sbobetcasino.orgfree.com^
 ||sbobetfun.org^
@@ -718230,6 +718538,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||sbwpwveyqunmi.space^
 ||sbx.daimlertruck.com^
 ||sbx.pagesjaunes.fr^
+||sbxhhdbstkgoj.website^
 ||sbxoukhwafjlx.site^
 ||sbxxyx.notino.cz^
 ||sby1.madeindesign.de^
@@ -719500,8 +719809,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||seapolo.com^
 ||seapurelab.digital^
 ||seaquake54.com^
-||sear-recycling.de^
-||sear-stahl.de^
 ||searbgbbmeixj.online^
 ||search-ads-api.joongna.com^
 ||search-carousel-widget.snc-prod.aws.cinch.co.uk^
@@ -720715,6 +721022,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||sensifyfugged.com^
 ||sensitiveclick.com^
 ||sensitivityfingertipdress.com^
+||sensizespae.com^
 ||sensobose.com^
 ||sensor.aqhg.online^
 ||sensor.crushon.ai^
@@ -722393,6 +722701,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||sepsineparah.com^
 ||septbajri.com^
 ||septemberbrightest.com^
+||septimetowcestos.cyou^
 ||septum-blurb33-plausible.raccooncity.linuxdev.dev^
 ||seputartuban.com^
 ||sepvbm.fromyouflowers.com^
@@ -722474,6 +722783,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||serl.mooo.com^
 ||sermfhdkrupwy.store^
 ||sermondirt.com^
+||sernjrxgszkkx.space^
 ||sero.serotalin.de^
 ||serolintuilziesophia.qpon^
 ||seronegativtte.info^
@@ -732449,6 +732759,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||shenshiads.com^
 ||shenxiangkeji.com^
 ||sheoil.newyorkandcompany.com^
+||sheolswrntburrock.cyou^
 ||shepherd.ff.avast.com^
 ||shepherd.sb.avast.com^
 ||sher.*.hu^
@@ -733333,6 +733644,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||shouyili.mobi^
 ||shouyoutan.com^
 ||shovelimmov.cfd^
+||shovescushatsanglice.cyou^
 ||shovon.zelonii.com^
 ||show-creative1.com^
 ||show-hn.com^
@@ -733739,6 +734051,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||sigo99.com^
 ||sigpkasumvti.in^
 ||siguatv.cn^
+||sigyyuldkgpqs.website^
 ||sihca.elevenaustralia.com^
 ||sihivauxuyowp.website^
 ||sihoqd.sheridan.com.au^
@@ -733872,6 +734185,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||simility.com^
 ||simki.pl^
 ||simlingproudly.com^
+||simlzlkutweha.website^
 ||simmeringsuitableunwoven.com^
 ||simmoncoxing.cyou^
 ||simoncinicancertherapy.com^
@@ -735194,6 +735508,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||slxacy.europcar.fi^
 ||slxktxaokcvon.site^
 ||slybheguvihki.online^
+||slyestjeg.com^
 ||slyimp.1thrive.com^
 ||slymdlssjeoaz.online^
 ||slytics.vitacost.com^
@@ -737419,7 +737734,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||smetrics.greenflag.com^
 ||smetrics.greenpan.us^
 ||smetrics.greenrow.com^
-||smetrics.greenstate.com^
 ||smetrics.group.pictet^
 ||smetrics.group.uhc.com^
 ||smetrics.groupama.fr^
@@ -738375,6 +738689,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||smetrics.myorp.ca^
 ||smetrics.myparliament.com^
 ||smetrics.mypersonalloanapp.com^
+||smetrics.mysanantonio.com^
 ||smetrics.mysensiva.com^
 ||smetrics.mysleepyhead.com^
 ||smetrics.myspringfield.com^
@@ -739281,7 +739596,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||smetrics.servicemagic.com^
 ||smetrics.servisnibalicky-online.cz^
 ||smetrics.severntrent.com^
-||smetrics.sfchronicle.com^
 ||smetrics.sfr.fr^
 ||smetrics.shangri-la.com^
 ||smetrics.shannons.com.au^
@@ -740213,6 +740527,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||smetrics.yo-ko-o.jp^
 ||smetrics.yola.com^
 ||smetrics.yourclip.life^
+||smetrics.yourconroenews.com^
 ||smetrics.yourdot.com^
 ||smetrics.yourdot.net^
 ||smetrics.yourheartsmessage.com^
@@ -740395,6 +740710,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||smoothglove.biz^
 ||smoothhmph.com^
 ||smoothlystep.com^
+||smoothrose.com^
 ||smoothvectorcompass.bond^
 ||smoppleuncase.com^
 ||smopy.com^
@@ -741068,6 +741384,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||soap.bubbleroom.no^
 ||soap.bubbleroom.se^
 ||soapboxrecant.cfd^
+||soapersovendry.com^
 ||soaperynutate.cfd^
 ||soapfighters.com^
 ||soarerlintier.click^
@@ -741242,7 +741559,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||soft.chaomeng8.com^
 ||soft.data.weather.360.cn^
 ||soft.jiegeng.com^
-||soft.wsyhn.com^
 ||soft4click.com^
 ||softaignidsoom.net^
 ||softalliance.org^
@@ -741322,6 +741638,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||soict.net.mydays.de^
 ||soidc.com^
 ||soidongbw.com^
+||soigneefaceoff.rest^
 ||soiiothsaying.info^
 ||soikcqzgvthsg.site^
 ||soil5hear.com^
@@ -741335,7 +741652,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||soimnu.nivki-park.com.ua^
 ||soinluck.com^
 ||sojcnfcvuslmv.online^
-||sojern.com^
 ||sojfqktwurvaf.online^
 ||sojjtp.e-wheels.no^
 ||sok.thespiritofkings.com^
@@ -741435,6 +741751,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||solidzzifies.info^
 ||solionenzymes.com^
 ||solionsbebops.cyou^
+||solisnote.study^
 ||solispartner.com^
 ||solitaire47.com^
 ||solitaire50.top^
@@ -742178,6 +742495,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||sosc.hrs.com^
 ||sosc.hrs.de^
 ||sosdhwtfgeeew.website^
+||sosebbyuqzhcs.online^
 ||soshake.com^
 ||sosizeer.shop^
 ||soska.us^
@@ -742221,7 +742539,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||soundmachine.net^
 ||soundmuseums.com^
 ||soundstocking.com^
-||soundworkshearing.screenconnect.com^
 ||soup.themadisonpartners.com^
 ||soup.v.qq.com^
 ||soupy-objective.pro^
@@ -742747,6 +743064,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||sparrowaboveaveragedefence.com^
 ||sparrowcanned.com^
 ||sparse-code.com^
+||sparsegame.pro^
 ||spartanamicus.com^
 ||spartanburgreporter.com^
 ||spartanglutted.cyou^
@@ -743809,6 +744127,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||sqxst.com^
 ||sqybjffybxnmn.site^
 ||sqybrgc6.xyz^
+||sqzepyqkwyruf.space^
 ||sqzfj.landmarkathletics.com^
 ||sqzjilvesbppo.space^
 ||sqzmjtshvepdb.online^
@@ -762910,7 +763229,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||static.zctx8.com^
 ||static.ziftsolutions.com^
 ||static.zng.com^
-||static.zongheng.com^
 ||static.zorka.agency^
 ||static.zotabox.com^
 ||static.zqwmedia.com^
@@ -765982,6 +766300,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||steadworthlegacy.com^
 ||steady-barterolden.live^
 ||steadycoast.biz^
+||steadycrayon.com^
 ||steadygarden.pro^
 ||steadyglobe.com^
 ||steadyhelmet.com^
@@ -766355,6 +766674,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||stnt.express-scripts.com^
 ||stnt.sky.at^
 ||stnt.sky.de^
+||stnvcwfmhyoqg.online^
 ||stoachdarts.com^
 ||stoajotdjrzyr.site^
 ||stoampaliy.net^
@@ -766380,6 +766700,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||stogeysfaxes.cyou^
 ||stogymashing.cfd^
 ||stoic-media.com^
+||stoicalsidearm.com^
 ||stokercashel.com^
 ||stokson.azurewebsites.net^
 ||stokvissoorky.com^
@@ -766416,6 +766737,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||stoopeddiscourse.com^
 ||stooperesdras.cyou^
 ||stoopsellers.com^
+||stoopsmusculi.com^
 ||stootribston.click^
 ||stop-nark.ru^
 ||stop-sign.com^
@@ -767097,6 +767419,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||strongercity.com^
 ||strongersidenotemalicious.com^
 ||strongholdnearby.com^
+||stronglark.com^
 ||stronglyspringdoubly.com^
 ||strongpasta.com^
 ||strossle.com^
@@ -767734,6 +768057,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||suevicnettie.com^
 ||suezandaqui.rest^
 ||suezs.tiffany.it^
+||sufae.com^
 ||sufesj.shop4runners.com^
 ||sufetv.chefuniforms.com^
 ||suffariethenic.com^
@@ -767796,6 +768120,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||sujev.cn^
 ||sujgbeemskayu.website^
 ||sujgsrsppqoij.site^
+||sujnfoajlomv.in^
 ||sujon.safetylearning.com.au^
 ||sukbrljztfujz.online^
 ||sukccufhrdbfu.online^
@@ -768940,6 +769265,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||swa.wowcher.co.uk^
 ||swabytec24.com^
 ||swackbrawned.com^
+||swackennigua.com^
 ||swaegoagzuctm.website^
 ||swagduftite.cyou^
 ||swaggedstrepenlowmen.cfd^
@@ -769131,6 +769457,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||swiftanalyticsprod.servicebus.windows.net^
 ||swiftapp.digital^
 ||swiftcapmontaluxsoftware-com.pages.dev^
+||swiftcedarmeadow.com^
 ||swiftemergency.pro^
 ||swiftenwhindle.com^
 ||swiftfleta.cfd^
@@ -772462,7 +772789,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||taixiumomo.com^
 ||taixiumomo.me^
 ||taixiumomo.net^
-||taixiusunwin.games^
 ||tajdmtszoslff.site^
 ||tajfgxiduzgby.site^
 ||tajgx3wulxxhf14lzhqu.s3.eu-central-1.amazonaws.com^
@@ -773429,6 +773755,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||tawdryson.com^
 ||tawjmkk1p6.com^
 ||tawk.to^
+||tawnbacefcz.com^
 ||tawsedbishops.cfd^
 ||tawweniasesfavism.info^
 ||tax.legacywisetax.com^
@@ -773783,6 +774110,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||tda.flaviavascon.com.br^
 ||tda.io^
 ||tda.sistemarendalivre.com^
+||tdalhavsnsokt.space^
 ||tdaqzz.graviditetskollen.nu^
 ||tdataspace.com^
 ||tdbc.redgalaxy.com^
@@ -773888,6 +774216,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||tdsg.schulte.de^
 ||tdska.cfd^
 ||tdslinetraffic.com^
+||tdspulse.com^
 ||tdsrilqk.dublin-chiropractic.com^
 ||tdss.alerapetshop.cl^
 ||tdss.nycmotors.cl^
@@ -773911,6 +774240,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||tdzfeckfa.com^
 ||tdzjab.alo-organic.com^
 ||tdzosv.bett1.pl^
+||tdzuuszrzvppo.website^
 ||tdzvvfdkcyhfv.online^
 ||tdzxxe.handyservice.de^
 ||te.ackermann.ch^
@@ -774032,7 +774362,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||team.moxtra.com^
 ||teamace.store^
 ||teambounder.com^
-||teamfreightdk.com^
 ||teamhodges.hodgesualumniandfriends.com^
 ||teammate.arclogics.com^
 ||teams-events-data.trafficmanager.net^
@@ -774250,6 +774579,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||tehuecoethylic.cyou^
 ||teichpoint.live^
 ||teigwaren.silikonbackform.com^
+||teiidaepyx.cyou^
 ||teijgy.herveleger.com^
 ||teilpragur.net^
 ||teimyesrhvruc.space^
@@ -775165,6 +775495,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||tenilstats.turner.com^
 ||tenis-team-km.com^
 ||tenis.antolie.com.br^
+||tenlahippie.rest^
 ||tenlets.com^
 ||tenlineunden.uno^
 ||tenmax.io^
@@ -775185,6 +775516,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||tent0mown.com^
 ||tentaclespencil.com^
 ||tentaculos.net^
+||tentagesidlingmusard.cyou^
 ||tentflooring.biljax.com^
 ||tenthsfrumpy.com^
 ||tentortarfa.com^
@@ -775632,6 +775964,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||tezeoddo.com^
 ||tezryhekh.com^
 ||tezyrlhucolnv.website^
+||tezyvzoeqtmli.space^
 ||tf.360.cn^
 ||tf.caohua.com^
 ||tf.hftaili.com^
@@ -775726,6 +776059,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||tfy.sswip.cn^
 ||tfyam4np2y.com^
 ||tfydgf.parfumcenter.hu^
+||tfygrqbgfymol.space^
 ||tfytvsqcktyaf.website^
 ||tfzjaf.loveparis.net^
 ||tfzzy4objtvy6.hlzn71bh261zzgrtx8vklvgp3q.cyou^
@@ -776287,6 +776621,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||theshemalesurvey.com^
 ||theshirtyouneed.com^
 ||theshorten.net^
+||thesialmudland.com^
 ||thesiliconreview.com^
 ||thesis08062025.shop^
 ||thesisadornpathetic.com^
@@ -776815,6 +777150,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||tidy.intel.in^
 ||tidy.intel.la^
 ||tidycamel.com^
+||tidycork.com^
 ||tidyingconfuseworm.com^
 ||tidyingwildly.com^
 ||tidymail.pro^
@@ -777339,6 +777675,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||titantrade.com^
 ||titel-kaufen.com^
 ||titersfungals.cfd^
+||titherbemuck.cfd^
 ||titi.18tzx.com^
 ||titi.qifajiang.cn^
 ||titienaffichegarrat.qpon^
@@ -777877,6 +778214,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||tknjwonueowwc.online^
 ||tknnawozqehad.online^
 ||tknpuaxrsmlqu.space^
+||tknubfiypfyhd.space^
 ||tkouaelagdzhx.space^
 ||tkpdemo.online^
 ||tkpenntaispfdm.com^
@@ -778061,7 +778399,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||tm-gta5-prod.ros.rockstargames.com^
 ||tm-marketing.wolterskluwer.com^
 ||tm-offers.gamingadult.com^
-||tm-women.ca^
 ||tm.agram.fr^
 ||tm.aqua-habita.be^
 ||tm.aqua-habita.fr^
@@ -778485,6 +778822,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||tnpubr.trendhim.ie^
 ||tnqdoauzykjme.website^
 ||tnqdqs.nusolbio.co.kr^
+||tnrbbprsbikudv.com^
 ||tnrlowinajjgu.site^
 ||tns-counter.ru^
 ||tns-cs.net^
@@ -778493,6 +778831,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||tns.simba.taobao.com^
 ||tns.tnsemployeeinsights.com^
 ||tnsgzlbrotxir.store^
+||tnsmagazfzbar.site^
 ||tnsmesfbmzqqw.online^
 ||tnt-production.nm-analytics.nelonenmedia.fi^
 ||tnt.yemeksepeti.com^
@@ -779035,6 +779374,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||topblogging.com^
 ||topbridge.digital^
 ||topbucks.com^
+||topcapfremtburbark.cfd^
 ||topcashvibes.com^
 ||topcasinos.bg^
 ||topcaststepwaycahiz.qpon^
@@ -779227,6 +779567,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||torbacku.com^
 ||torbit.com^
 ||torchefondecto.com^
+||torcherdorab.rest^
 ||torchfriendlypay.com^
 ||tordarknetmarket2022.link^
 ||tordarkwebmarketlink.link^
@@ -788678,6 +789019,8 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||tularetimes.com^
 ||tulip18.com^
 ||tulipaspen.com^
+||tulipstone.biz^
+||tulipstone.info^
 ||tulipwoodsopponenlls.info^
 ||tulsastandard.com^
 ||tulsiveep.click^
@@ -788846,6 +789189,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||turkifytroic.com^
 ||turkish.net.anwalt.de^
 ||turkishairines.info^
+||turkoisrehear.rest^
 ||turkstench.com^
 ||turmanyniuapu.space^
 ||turmeque.com^
@@ -789442,6 +789786,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||tybanfsgwdplt.site^
 ||tybffeppxwzmm.website^
 ||tybfxw.puma.com^
+||tybrncpqvyncu.space^
 ||tybuniaoceuhy.online^
 ||tyburnpenalty.com^
 ||tychon.bid^
@@ -789621,11 +789966,13 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||tzrhslralubbx.online^
 ||tzrxajoveqvno.space^
 ||tzryswtdmcuiy.site^
+||tzsbxliwtcpcn.website^
 ||tzsmatvneyicj.space^
 ||tzsovmogeatxx.site^
 ||tzsvwlszwfa.com^
 ||tzswoxsfjwsxl.space^
 ||tztbijfdycgdd.space^
+||tzttazld.com^
 ||tzuklavoe.net^
 ||tzur.intersport.me^
 ||tzvpn.site^
@@ -790589,6 +790936,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ugqlsv.tutete.com^
 ||ugrgujwxjxsuf.space^
 ||ugrpu.warmies.com^
+||ugrsfqgqiegyf.website^
 ||ugskknomlwiln.online^
 ||ugsqgrktszazz.site^
 ||ugssd.fredericks.com^
@@ -790667,6 +791015,8 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||uhnvoddrtwyeg.website^
 ||uhodsplo.com^
 ||uhoh.etke.cc^
+||uhoqxezuedkxo.online^
+||uhozxhuxlqphd.site^
 ||uhpdsplo.com^
 ||uhpio.activatedyou.com^
 ||uhppnuqatxbaw.online^
@@ -790679,6 +791029,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||uhslbfnnqqqqh.space^
 ||uhsmmaq4l2n5.com^
 ||uhssubduedbruiser.cyou^
+||uhtoiexiqqjfh.space^
 ||uhu506bb.s3.amazonaws.com^
 ||uhuamdzywzxsc.online^
 ||uhuscgdeybspg.space^
@@ -791796,6 +792147,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||un8hlx.com^
 ||unablehope.com^
 ||unablewhollyold.com^
+||unacceptable-dad.pro^
 ||unaccountablepie.com^
 ||unacorabba.store^
 ||unacutedassent.cyou^
@@ -791878,6 +792230,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||unblocksit.es^
 ||unbodyodso.com^
 ||unbrick.id^
+||unbriefcoeval.cyou^
 ||unbrownunflat.com^
 ||unbrtp.fiyo.be^
 ||unbulkydewer.qpon^
@@ -792309,6 +792662,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||unknown47.top^
 ||unknowncrate.com^
 ||unknowndeliquencydeliquencypenthouse.com^
+||unknowndemerge.com^
 ||unknownidea.com^
 ||unknowpottled.cfd^
 ||unl1zvy2zuyn.franchiseplus.nl^
@@ -792436,6 +792790,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||unropegaud.com^
 ||unrotedsatan.cfd^
 ||unrovenochreae.com^
+||unrowbelgassaccos.cyou^
 ||unruly.co^
 ||unrulycornersunderage.com^
 ||unrulymedia.com^
@@ -792613,6 +792968,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||uoior.lumeraa.net^
 ||uoird.jiujitsu.com^
 ||uoizyoqicwwyo.space^
+||uojapfgnjmjhk.site^
 ||uojcu.dimebeautyco.com^
 ||uojmdgacsagrp.site^
 ||uojmfkqolclhk.online^
@@ -792751,7 +793107,6 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||updatepage.kuwo.cn^
 ||updaterack.com^
 ||updaterelic.cfd^
-||updates.170-75-167-18.nip.io^
 ||updates.aem.org^
 ||updates.conexpoconagg.com^
 ||updates.gaylordhotels.com^
@@ -792853,6 +793208,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||uppitytime.com^
 ||uppoproble.cfd^
 ||uppro.ru^
+||uppropstoorie.cfd^
 ||uppyads.com^
 ||upqdazjgizzfl.space^
 ||upqkbrzsglhtv.site^
@@ -793009,6 +793365,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||uqtj2rwff92lw51if.cyou^
 ||uqtslulxiarcu.website^
 ||uqtwyajmw.com^
+||uqugcuuxhquhn.site^
 ||uquuusorusfnd.site^
 ||uqvgtqnthkqgi.space^
 ||uqvkttcefpxcn.online^
@@ -793574,6 +793931,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||usonar.jp^
 ||usooxrztkgwye.online^
 ||usovivvowakqp.site^
+||usowyqzfqxcho.online^
 ||usoxhzmpfqehe.space^
 ||usoxsak.icu^
 ||usp1.baidu.com^
@@ -793620,9 +793978,11 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||usuf.candukang.cn^
 ||usuncut.com^
 ||usunwirusa.pl^
+||usurersmolasse.com^
 ||usurv.com^
 ||usuxodfefavbm.space^
 ||usv.kenfulk.com^
+||usv1go6q0.com^
 ||usvetdsp.com^
 ||usvrkrkqfnzbh.online^
 ||usvslqoguid.com^
@@ -794304,6 +794664,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||utp.ucweb.com^
 ||utparral.edu.mx^
 ||utqfh.dermdude.com^
+||utqjigujunqln.site^
 ||utqsamjgxtrhv.website^
 ||utr.utravel.it^
 ||utrack.buybox.click^
@@ -794353,6 +794714,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||utxtehvydvtus.website^
 ||utyuqa.skiwebshop.nl^
 ||utzacheiye.com^
+||utzqwvjgakueq.space^
 ||utzr.intersport.si^
 ||utzxfxtxyyvhx.site^
 ||utzzytfmbfekv.website^
@@ -795107,6 +795469,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||vaccines.news^
 ||vaccineverifyweaker.com^
 ||vaccinewars.com^
+||vackbqcbfnhon.site^
 ||vaclib.org^
 ||vacruwsug.com^
 ||vactubhipa.in^
@@ -795124,6 +795487,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||vads.vn^
 ||vaegpkuxjilgs.website^
 ||vaelmoriexanthyrel.click^
+||vaerbhsimutya.site^
 ||vaeth.cn^
 ||vaexdbkvpgpob.site^
 ||vafbpeqennikp.website^
@@ -795912,6 +796276,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||vcvyvahlcxjah.online^
 ||vcwqniiujwzuj.space^
 ||vcwvxvwpdliks.online^
+||vcxkfkabvwatn.online^
 ||vcxsrv.com^
 ||vcxtkb.myomee.com^
 ||vcxzp.com^
@@ -795932,6 +796297,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||vdaajezzqztsv.site^
 ||vdacdn1.viettel.vn^
 ||vdacdn2.viettel.vn^
+||vdaiaqccnbhke.site^
 ||vdangi.topshelfgolf.com^
 ||vdapprecv.app.cntvwb.cn^
 ||vdbaa.com^
@@ -796278,6 +796644,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||venture-365-inspired.com^
 ||venture-enterprising.com^
 ||venturead.com^
+||ventureastoned.cyou^
 ||venturemen.com^
 ||venturesupwardcreated.com^
 ||venturewigbeast.com^
@@ -796402,6 +796769,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||verkoopmenu.nl^
 ||vermeilrentelle.net^
 ||vermesskatjjoles.info^
+||vermilvented.rest^
 ||vermilyerthen.com^
 ||vermitinam.store^
 ||vermonexia.net^
@@ -796821,6 +797189,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||vhqsa.tegsport-us.com^
 ||vhqxhj.siegener-jobanzeiger.de^
 ||vhrbxb.vidaxl.nl^
+||vhrhkpvgygoegn.com^
 ||vhribrqggheaj.website^
 ||vhrjzafblesxw.com^
 ||vhrubgqfopfgw.space^
@@ -797545,6 +797914,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||viktech.viktech.dk^
 ||viktoria-center.ru^
 ||viktsqzdbvboe.site^
+||viktuqmqydwde.site^
 ||vikvvmfwclbev.site^
 ||vikznozzhxnmx.site^
 ||vil2.er2o6ctg6eniu3cb54g6ghlpo3.cyou^
@@ -798286,6 +798656,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||vittoriagrowth-shop.pages.dev^
 ||vittorioedgeai.com^
 ||vityhoughinimal.com^
+||vitzxlhcvfjtu.website^
 ||viu.viubyhub.com^
 ||viuniabbfpy.com^
 ||viuvwgrt.adamsvanlines.com^
@@ -798520,6 +798891,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||vktl8lqtzn83lc7h.bcet1rypf3mxwxy.cyou^
 ||vkupon.ru^
 ||vkusxpjuzoqyz.online^
+||vkuvwgvyeqwmy.site^
 ||vkuwrp.remorques-discount.com^
 ||vkvmatnuscqkn.space^
 ||vkwaeo.com^
@@ -799199,6 +799571,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||voila.love^
 ||voilecryptelle.com^
 ||voilerendencia.com^
+||voiphdbeskwpj.online^
 ||voipytecnologia.net.mydays.de^
 ||voiqe.nursinghomeabusecenter.com^
 ||voirpfhavircs.online^
@@ -799586,6 +799959,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||vppgamingnetwork.com^
 ||vppgfw.daikyo-anabuki.co.jp^
 ||vppst.iltrovatore.it^
+||vpqbkeajqfzqd.space^
 ||vpqoqearlrfia.website^
 ||vprecdcggkrtz.site^
 ||vproptrader.com^
@@ -799699,6 +800073,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||vrasto.openapp.link^
 ||vratislavialex.pl^
 ||vrauwhahnrjuh.space^
+||vrbcaluweg.com^
 ||vrbrothers.com^
 ||vrbzg.craftclubco.com^
 ||vrcamdl.istaging.com^
@@ -800111,6 +800486,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||vubmzx.com^
 ||vubu.pl^
 ||vubwogkktknsu.online^
+||vubwtcmocompd.space^
 ||vucxfzsavoxdd.online^
 ||vudbctybnxdon.space^
 ||vudequyangktk.site^
@@ -800299,6 +800675,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||vviav.leftonfriday.com^
 ||vviietcombank.com^
 ||vvikao.brighton.com^
+||vvilqqgiejzgh.space^
 ||vvjacrtsivivq.online^
 ||vvjffwrzebnic.website^
 ||vvjfyahvji.com^
@@ -800377,6 +800754,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||vwetgvfpqybfu.space^
 ||vweuk9vf.hf7mlgjm6twbb5hjyn6b9xi2u.cyou^
 ||vwexrk.englishhome.com.tr^
+||vwfqqsmdddccq.online^
 ||vwfsba.jeek.jp^
 ||vwfwdxariknxp.website^
 ||vwfxuhjgwwent.online^
@@ -800522,6 +800900,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||vyalyccsbpuse.space^
 ||vyanda.bonparfumeur.com^
 ||vyandboduppai.online^
+||vyatpqqpbqits.site^
 ||vyaxpakflzzvt.space^
 ||vyazxenixrfog.space^
 ||vybbem.avtovzglyad.ru^
@@ -800936,6 +801315,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||w88banh.com^
 ||w88bkk.com^
 ||w88c1.com^
+||w88city.com^
 ||w88club.com^
 ||w88gp.com^
 ||w88hn.com^
@@ -801318,6 +801698,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||wap4dollar.com^
 ||wapbaze.com^
 ||wapforum.org^
+||wapitiemigreebiontic.cyou^
 ||wapitismee.rest^
 ||wapka.club^
 ||wapka.site^
@@ -802005,6 +802386,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||wdwdjwodpqjzm.site^
 ||wdwlpqsgdxpov.space^
 ||wdxjfsfgxaswa.online^
+||wdxmgjexkioti.site^
 ||wdxuugjqeavzv.space^
 ||wdxzlv.org^
 ||wdyfx.ltliang.com^
@@ -802091,6 +802473,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||weather.fixitpro.ro^
 ||weatherbytes.net^
 ||weatherforecastmap.com^
+||weatherheath.info^
 ||weatherplllatform.com^
 ||weatherpush.net^
 ||weathet.com^
@@ -803493,6 +803876,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||wefinexvietnam.xyz^
 ||wefixfeet.org^
 ||wefk2dgegr.com^
+||wefnxcbkgvsku.site^
 ||weforads.com^
 ||weg.weegallery.com^
 ||wegetpaid.net^
@@ -803946,6 +804330,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||wgczby.foroffice.ru^
 ||wgdjti.sos-kinderdorf.de^
 ||wgdotbbdbfktr.space^
+||wgdryjdmzlrmh.site^
 ||wgeaqi.laredoute.gr^
 ||wgebnh.mynavi-agent.jp^
 ||wgerhfypjlycg.site^
@@ -804116,6 +804501,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||whemmelhamza.com^
 ||whenceinsular.com^
 ||whenculturetravels.com^
+||wheneeremparlveiny.cfd^
 ||whenmehany.com^
 ||whennotsharingiscaring.com^
 ||whensobrehon.rest^
@@ -804313,6 +804699,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||whtr2024.org^
 ||whumpedbeennut.cyou^
 ||whuptukuzi.net^
+||whutterplutter.com^
 ||whuwoawain.com^
 ||whuzjigsawnaukrar.cyou^
 ||whuzucot.net^
@@ -804384,6 +804771,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||widespace.com^
 ||widespreadcomponent.com^
 ||widestep.com^
+||widestsaip.cyou^
 ||widewayrealestate.dubaii.me^
 ||widexenmexico.com.mx^
 ||widget-api.dmm.co.jp^
@@ -804525,6 +804913,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||wigkxx.jetcost.com^
 ||wignosy.com^
 ||wigongrti.in^
+||wigozvcysizlp.online^
 ||wigscordel.com^
 ||wigtuxopb.in^
 ||wigvceapsow.com^
@@ -804754,6 +805143,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||winbuyer.com^
 ||wincersalmahs.cyou^
 ||winchesmondodenude.cfd^
+||winchyare.cfd^
 ||wincleaner.com^
 ||winclub.net^
 ||winconnectdigital.org^
@@ -805414,6 +805804,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||wmst.custosmonitoring.com^
 ||wmtchliztxcvp.website^
 ||wmtten.com^
+||wmuepelffudit.space^
 ||wmukcrethgqcq.online^
 ||wmvroh.sgd.de^
 ||wmvtg.reasonclothing.com^
@@ -805539,12 +805930,14 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||woaldskathode.com^
 ||woanwm.groupintown.it^
 ||wobblerwoe.com^
+||wobblestatian.com^
 ||wobblyfudged.com^
 ||wobo888.cc^
 ||wobqizsvitxmk.website^
 ||wobs.route.com^
 ||wobtuunyjybzw.online^
 ||wocjbj.shop^
+||wocjywecmcmin.site^
 ||woclgf.buy123.com.tw^
 ||wocnb.org^
 ||wocqtskynmtxc.site^
@@ -805559,6 +805952,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||woefxy.monicaroom.com^
 ||woegbovebslam.website^
 ||woehv.q646316x63p9xmrrko9pw3iq6zww9mqemte.cyou^
+||woekhzwqgrrwj.site^
 ||wof.hnltcw.com^
 ||wofdhlndeogsp.space^
 ||wofjmcsdwkimt.online^
@@ -805959,6 +806353,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||wowreality.info^
 ||wowshortvideos.com^
 ||wowtop.shop^
+||wowvjkcrbsody.space^
 ||woxbnkonxwvrk.site^
 ||woyawayluger.qpon^
 ||woyiman.com^
@@ -805976,6 +806371,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||wp.9bet.build^
 ||wp.lockmysneaker.com^
 ||wp.services^
+||wp11om21ezgl9t6w3rr7gnxfq1c.rest^
 ||wp3.xyz^
 ||wp3advesting.com^
 ||wp3qhtu5.pro^
@@ -806393,6 +806789,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||wsqbs.kickit.net^
 ||wsqdhjdmelsbl.website^
 ||wsqgpybvussjb.site^
+||wsqmtoimtqvvb.online^
 ||wsqsdxcelggje.website^
 ||wsrmmeokaabac.online^
 ||wss.hbpl.co.uk^
@@ -809417,6 +809814,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||x57772.com^
 ||x5hw82.3kfymtch6e1x7c8pxtr.cyou^
 ||x5qqspqydn.data.adobedc.net^
+||x5tvs1t32.com^
 ||x5x.uxf6gkki26h8hx8p49885e.cyou^
 ||x6.yakiuchi.com^
 ||x680.sgvtribune.com^
@@ -809463,6 +809861,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||x9.shinobi.jp^
 ||x90x.net^
 ||x94pjnejo.com^
+||x9cyu364.xyz^
 ||x9ert.p6uz6fjn6zvwyzkwk351l.cyou^
 ||x9flqeptn.com^
 ||x9fnzrtl4x8pynsf.com^
@@ -809735,6 +810134,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||xclicks.net^
 ||xclikgrueb.com^
 ||xclusivetouch.co.uk^
+||xcmsuwqtmkner.site^
 ||xcmz999.com^
 ||xcnfzp.icu^
 ||xcnn.com^
@@ -809771,6 +810171,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||xdadang.com^
 ||xdagsmdgyoomi.online^
 ||xdaoxa.footasylum.com^
+||xdawexskkuuue.online^
 ||xdazdu.bravafabrics.com^
 ||xdbchs.bradfordexchange.com^
 ||xdbfroeqjhkqw.site^
@@ -809791,6 +810192,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||xdhdubnhaymal.site^
 ||xdhrvr.icu^
 ||xdiccukqbviiz.online^
+||xdiokxkkufykm.space^
 ||xdirectx.com^
 ||xdisctracking.pw^
 ||xdisplay.site^
@@ -810371,6 +810773,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||xiti.com^
 ||xitongku.cc^
 ||xitongqingli.com^
+||xitugjzhdjone.site^
 ||xitvce.webtretho.com^
 ||xitwythx.com^
 ||xiuksf.worten.es^
@@ -810624,6 +811027,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||xlmc.sec.miui.com^
 ||xlmhzcnqtnqqr.site^
 ||xlmuhiaozekzh.site^
+||xlmyydquxfxhg.website^
 ||xlnkn.axparis.com^
 ||xlog*-*.tiktokv.com^
 ||xlog-va.musical.ly^
@@ -812128,6 +812532,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||xp.26vz1uwr3qgfotgk9vuu.cyou^
 ||xp.allianz.de^
 ||xp.atlassian.com^
+||xp1k3ntqj.com^
 ||xp2023-pix.s3.amazonaws.com^
 ||xp308.cn^
 ||xp3366.com^
@@ -812165,6 +812570,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||xpj8088.com^
 ||xpjcg.oss-accelerate.aliyuncs.com^
 ||xpjfvzoqznrpg.site^
+||xpjihvoghsfak.website^
 ||xpjkf888.com^
 ||xpjtjsfbnxorq.site^
 ||xpjylc9977.com^
@@ -812641,6 +813047,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||xuezuffgvsaya.space^
 ||xufbyaikmokau.space^
 ||xufihfrsmrbvv.website^
+||xufozqobdaknn.space^
 ||xuglajov.in^
 ||xugsrpmdnvcwq.website^
 ||xugxwq.e-hoi.de^
@@ -812704,6 +813111,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||xutpiayukwxsl.online^
 ||xutwjkyhpmayq.space^
 ||xuuy19fiyvw4nj.rest^
+||xuvopbfhdbioo.site^
 ||xuvxaknemnska.site^
 ||xuwmylm697.com^
 ||xuxtzbczsxcrs.website^
@@ -812898,6 +813306,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||xxrfps.revault.co.kr^
 ||xxrmyp.carsdirect.com^
 ||xxrvhvgqksptg.online^
+||xxrxmqryrzeon.site^
 ||xxsdtb.edreams.com^
 ||xxsfdsmz3.stape.dev^
 ||xxshdknfgltfr.site^
@@ -813004,6 +813413,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||xy9px7z.uqtj2rwff92lw51if.cyou^
 ||xya4.groupefsc.com^
 ||xyahug.luxuryonly.com^
+||xybdvpeubewrq.website^
 ||xybqg.com^
 ||xybrf8tcvf.com^
 ||xycdn.com^
@@ -813160,6 +813570,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||xzjsvcjq.cbdmall.com^
 ||xzk56n.4u9bk5t241elqih2k7.cyou^
 ||xzkhpowjz7wty329.cfd^
+||xzknamowlnckd.website^
 ||xzkumjdqj.com^
 ||xzlxgo.bestofsigns.com^
 ||xzlzfiseeuxfw.site^
@@ -813470,6 +813881,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||yatrk.xyz^
 ||yaudgharry.cfd^
 ||yaudience.com^
+||yaudnecia.com^
 ||yaukggyktvseg.space^
 ||yaupaibcfqfvh.online^
 ||yaupdizzy.com^
@@ -813613,6 +814025,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||yciorh.chaty-chalupy-dds.cz^
 ||ycjhuh.stripe-club.com^
 ||ycjisa.cn^
+||ycjltymmrppvn.website^
 ||ycjxzf.footway.no^
 ||yckzwrlrapwbk.site^
 ||yclgl.beachbound.com^
@@ -813630,6 +814043,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ycqurwvvwgjvi.site^
 ||ycreateam.cn^
 ||ycruqyvxvsijm.site^
+||ycsdfxnxmcehm.website^
 ||ycsixagtzyhs.com^
 ||ycspreview.com^
 ||ycsshb.cn^
@@ -814147,6 +814561,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||yhznde.materiel-aventure.fr^
 ||yhzofhfjcynkg.site^
 ||yi.ximizi.com^
+||yi8hcxkw1f5uej1ttl.cfd^
 ||yiacorwiwiyud.space^
 ||yiafbw.otticanet.com^
 ||yialmiduwmmfm.online^
@@ -814572,6 +814987,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ymghkfnajwmpk.space^
 ||ymgjc.com^
 ||ymgmmlqakrllc.space^
+||ymgzzyanmuood.space^
 ||ymhcvaazupdsp.online^
 ||ymhxbjocfccte.com^
 ||ymhxgl.belluna-gourmet.com^
@@ -814892,6 +815308,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||young-expert.pro^
 ||young-whatsapp.com^
 ||youngbonnet.com^
+||youngdawn.com^
 ||youngerupbears.cyou^
 ||youngfun.pro^
 ||youngle.tech^
@@ -815136,6 +815553,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||yqhzzrmwbdgxo.online^
 ||yqigli.tourlane.de^
 ||yqiila.nuernberger-jobanzeiger.de^
+||yqikbzlkeyius.website^
 ||yqimfebwvumsp.site^
 ||yqjlg14t74pu2ntue.cyou^
 ||yqjmtiuooduls.com^
@@ -815196,6 +815614,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||yrfyr.cpskinhealthpro.com^
 ||yrgazznczajzt.site^
 ||yrgncw.footlocker.de^
+||yrgolegfynzhq.space^
 ||yrgpgaqspzbmk.online^
 ||yritfq.polo-motorrad.com^
 ||yriurcefqbxtb.site^
@@ -815329,6 +815748,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||ytdhg.agjeans.com^
 ||ytdksb.com^
 ||ytdownloader.com^
+||ytdptytbrzrvz.site^
 ||ytechinhhang.net^
 ||ytelc.com^
 ||ytelcelbf.art^
@@ -816738,6 +817158,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||zeidaesparidsshi.cfd^
 ||zeigdeinbein.de^
 ||zeigraim.com^
+||zeissmisaim.cyou^
 ||zeitschmuckresearch.com^
 ||zejzj.yourinvestorleads.com^
 ||zekagaibrryns.space^
@@ -816770,6 +817191,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||zemjodelie.shop^
 ||zemmndpahyhjy.site^
 ||zemmwvyxgnrxs.space^
+||zemstvooaken.com^
 ||zemuripelav.com^
 ||zemwmv.tretti.se^
 ||zen-core-fr.allawnos.com^
@@ -817247,6 +817669,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||zhutanqi.com^
 ||zhuuv.maoyumao.net^
 ||zhuvufyqrzmta.site^
+||zhvcwpeqqevzr.space^
 ||zhwdqs.currentbody.de^
 ||zhwsixguoj.com^
 ||zhy333.com^
@@ -817330,6 +817753,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||zilmaraalencar.com.br^
 ||zilmwz.gsm55.it^
 ||ziltgtqmrrhwi.space^
+||zilvjfcheznij.online^
 ||zimadifirenze.net.anwalt.de^
 ||zimg.jp^
 ||zimjmw.hidaily.co.kr^
@@ -818856,6 +819280,7 @@ yatu.tv,yhdm7.com,yhdm95.com,xdm530.com##+js(aopw,document.oncontextmenu)
 ||zwuyzk.aabcollection.com^
 ||zwvbmysbmdkoc.site^
 ||zwviaudbvtrbf.website^
+||zwvthtxyuyivd.site^
 ||zwwa.h2pzh.cn^
 ||zwxlsbjicxmid.online^
 ||zwxtfp.icu^
